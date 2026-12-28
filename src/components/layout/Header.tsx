@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Menu, MessageCircle, Phone, X } from 'lucide-react';
 import { BUSINESS, NAV_ITEMS } from '../../data/business';
+import { BrandMark } from '../ui/BrandMark';
 import { Button } from '../ui/Button';
 
 export function Header() {
@@ -39,13 +40,7 @@ export function Header() {
     <>
       <header className={`td-header ${scrolled ? 'td-header--scrolled' : ''}`}>
         <div className="td-container td-header__inner">
-          <a href="#trang-chu" className="td-wordmark" aria-label="Cho Thuê Xe Máy Tấn Đạt – Trang chủ">
-            <span className="td-wordmark__mark" aria-hidden="true">TĐ</span>
-            <span className="td-wordmark__text">
-              <span className="td-wordmark__brand">{BUSINESS.displayName}</span>
-              <span className="td-wordmark__sub">Cho Thuê Xe Máy • Đà Nẵng</span>
-            </span>
-          </a>
+          <BrandMark />
 
           <nav className="td-nav" aria-label="Điều hướng chính">
             <ul className="td-nav__list">
@@ -99,7 +94,17 @@ export function Header() {
         aria-hidden={!menuOpen}
       >
         <div className="td-drawer__head">
-          <span className="td-wordmark__brand">{BUSINESS.brandName}</span>
+          <span className="td-drawer__brand">
+            <img
+              src="/images/brand/logo-mark.svg"
+              alt=""
+              width={32}
+              height={32}
+              className="td-wordmark__logo"
+              aria-hidden="true"
+            />
+            <span className="td-wordmark__brand">{BUSINESS.brandName}</span>
+          </span>
           <button
             type="button"
             className="td-menu-toggle"

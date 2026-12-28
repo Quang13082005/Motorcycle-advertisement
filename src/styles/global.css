@@ -243,18 +243,16 @@ ol {
   flex-shrink: 0;
 }
 
-.td-wordmark__mark {
-  width: 38px;
-  height: 38px;
+.td-wordmark__logo {
+  display: block;
+  flex-shrink: 0;
   border-radius: 10px;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: 0.9rem;
-  letter-spacing: 0.04em;
-  color: var(--color-ivory);
-  background: linear-gradient(145deg, #272b31, #17191c);
-  border: 1px solid rgba(201, 107, 50, 0.65);
+}
+
+.td-drawer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
 }
 
 .td-wordmark__text {

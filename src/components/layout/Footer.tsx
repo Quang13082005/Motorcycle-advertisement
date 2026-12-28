@@ -1,18 +1,13 @@
 import { ArrowUp, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS, NAV_ITEMS } from '../../data/business';
+import { BrandMark } from '../ui/BrandMark';
 
 export function Footer() {
   return (
     <footer className="td-footer">
       <div className="td-container td-footer__grid">
         <div className="td-footer__brand">
-          <a href="#trang-chu" className="td-wordmark" aria-label={BUSINESS.brandName}>
-            <span className="td-wordmark__mark" aria-hidden="true">TĐ</span>
-            <span className="td-wordmark__text">
-              <span className="td-wordmark__brand">{BUSINESS.displayName}</span>
-              <span className="td-wordmark__sub">{BUSINESS.brandName}</span>
-            </span>
-          </a>
+          <BrandMark subtitle={BUSINESS.brandName} />
           <p className="td-footer__intro">
             Dịch vụ cho thuê xe máy tại Đà Nẵng (làm hợp đồng tại cửa hàng, cấp mũ bảo hiểm khi
             thuê xe), giá thuê theo ngày từ 100.000đ đến 180.000đ/ngày.

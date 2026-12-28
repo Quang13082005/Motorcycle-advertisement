@@ -45,28 +45,54 @@ export function useScrollReveal<T extends HTMLElement>() {
       return;
     }
 
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight * 0.92) {
+    const shouldReveal = () => {
+      const rect = el.getBoundingClientRect();
+      return rect.top <= window.innerHeight * 1.02;
+    };
+
+    if (shouldReveal()) {
       setRevealed(true);
       return;
     }
 
     setRevealed(false);
-    const observer = new IntersectionObserver(
+
+    let observer: IntersectionObserver | null = null;
+    const revealNow = () => {
+      setRevealed(true);
+      observer?.disconnect();
+      window.removeEventListener('scroll', onScrollOrResize);
+      window.removeEventListener('resize', onScrollOrResize);
+    };
+
+    const onScrollOrResize = () => {
+      if (shouldReveal()) {
+        revealNow();
+      }
+    };
+
+    observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) {
-            setRevealed(true);
-            observer.disconnect();
+          if (entry.isIntersecting || entry.intersectionRatio > 0 || shouldReveal()) {
+            revealNow();
             break;
           }
         }
       },
-      { threshold: 0.08, rootMargin: '0px 0px -40px 0px' },
+      // threshold: 0 ensures tall mobile sections trigger as soon as 1px enters the viewport
+      { threshold: 0, rootMargin: '100px 0px 100px 0px' },
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
+    window.addEventListener('scroll', onScrollOrResize, { passive: true });
+    window.addEventListener('resize', onScrollOrResize, { passive: true });
+
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('scroll', onScrollOrResize);
+      window.removeEventListener('resize', onScrollOrResize);
+    };
   }, [reducedMotion]);
 
   return { ref, revealed };
