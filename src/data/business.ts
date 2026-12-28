@@ -1,0 +1,111 @@
+export interface NavItem {
+  label: string;
+  href: string;
+}
+
+export const BUSINESS = {
+  brandName: 'Cho Thuê Xe Máy Tấn Đạt',
+  displayName: 'TẤN ĐẠT',
+  address: '199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính bến xe)',
+  googleMapsDirectionsHref:
+    'https://www.google.com/maps/search/?api=1&query=199-201+T%C3%B4n+%C4%90%E1%BB%A9c+Th%E1%BA%AFng,+H%C3%B2a+Minh,+Li%C3%AAn+Chi%E1%BB%83u,+%C4%90%C3%A0+N%E1%BA%B5ng,+Vi%E1%BB%87t+Nam',
+  phoneDisplay: '0931 981 789',
+  phoneHref: 'tel:+84931981789',
+  zaloDisplay: '0931 981 789',
+  zaloHref: 'https://zalo.me/0931981789',
+  copyrightYear: 2026,
+} as const;
+
+export const NAV_ITEMS: NavItem[] = [
+  { label: 'Trang chủ', href: '#trang-chu' },
+  { label: 'Xe cho thuê', href: '#xe-cho-thue' },
+  { label: 'Giới thiệu', href: '#gioi-thieu' },
+  { label: 'Quy định', href: '#quy-dinh' },
+  { label: 'Liên hệ', href: '#lien-he' },
+];
+
+export const HERO_CONTENT = {
+  eyebrow: '199-201 Tôn Đức Thắng • Đối diện cổng chính bến xe',
+  headline: 'Chủ động hành trình – Tự do khám phá Đà Nẵng.',
+  description:
+    'Khám phá các dòng xe số, xe tay ga và xe côn tay từ 100.000đ/ngày tại Cho Thuê Xe Máy Tấn Đạt. Cấp mũ bảo hiểm khi thuê xe, làm hợp đồng trực tiếp tại cửa hàng.',
+  ctaCall: 'Gọi 0931 981 789',
+  ctaZalo: 'Nhắn Zalo ngay',
+  ctaExplore: 'Khám phá các dòng xe',
+} as const;
+
+export interface BenefitItem {
+  id: string;
+  title: string;
+  description: string;
+  icon: 'camera' | 'phone' | 'clipboard' | 'mapPin';
+}
+
+export const VERIFIED_BENEFITS: BenefitItem[] = [
+  {
+    id: 'real-photos',
+    icon: 'camera',
+    title: 'Hình ảnh xe thực tế & mũ bảo hiểm đi kèm',
+    description:
+      'Toàn bộ ảnh xe máy trên website là ảnh thực tế của cửa hàng; khách hàng được cấp mũ bảo hiểm khi thuê xe.',
+  },
+  {
+    id: 'direct-contact',
+    icon: 'phone',
+    title: 'Tư vấn trực tiếp với Tấn Đạt',
+    description:
+      'Trao đổi nhanh qua Hotline hoặc Zalo 0931 981 789 để kiểm tra xe còn sẵn và lựa chọn mẫu xe phù hợp.',
+  },
+  {
+    id: 'clear-contract-deposit',
+    icon: 'clipboard',
+    title: 'Hợp đồng & đặt cọc rõ ràng',
+    description:
+      'Khách hàng có CCCD và bằng lái xe, đến cửa hàng làm hợp đồng; cọc 1.000.000đ (xe số/xe côn) hoặc 2.000.000đ (xe ga) khi để 1 CCCD.',
+  },
+  {
+    id: 'confirmed-location',
+    icon: 'mapPin',
+    title: 'Ngay đối diện cổng chính bến xe',
+    description:
+      'Địa chỉ 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng – dễ tìm đường và thuận tiện ghé nhận xe.',
+  },
+];
+
+export interface ProcessStep {
+  number: string;
+  title: string;
+  description: string;
+  icon: 'message' | 'compass' | 'check' | 'bike';
+}
+
+export const RENTAL_PROCESS: ProcessStep[] = [
+  {
+    number: '01',
+    icon: 'message',
+    title: 'Liên hệ qua điện thoại / Zalo',
+    description:
+      'Gọi trực tiếp 0931 981 789 hoặc nhắn Zalo để kiểm tra xe còn sẵn và được tư vấn dòng xe phù hợp.',
+  },
+  {
+    number: '02',
+    icon: 'compass',
+    title: 'Chuẩn bị CCCD, bằng lái xe & tiền cọc',
+    description:
+      'Mang theo CCCD và bằng lái xe hợp lệ; mức cọc khi để 1 CCCD là 1.000.000đ với xe số/xe côn hoặc 2.000.000đ với xe tay ga.',
+  },
+  {
+    number: '03',
+    icon: 'check',
+    title: 'Đến 199-201 Tôn Đức Thắng làm hợp đồng',
+    description:
+      'Ghé cửa hàng tại 199-201 Tôn Đức Thắng (đối diện cổng chính bến xe) để làm hợp đồng thuê xe minh bạch.',
+  },
+  {
+    number: '04',
+    icon: 'bike',
+    title: 'Nhận xe, nhận mũ bảo hiểm & khởi hành',
+    description:
+      'Kiểm tra xe cùng cửa hàng, nhận mũ bảo hiểm được cấp kèm và bắt đầu hành trình khám phá Đà Nẵng.',
+  },
+];

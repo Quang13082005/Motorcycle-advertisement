@@ -1,0 +1,89 @@
+/* ==========================================================================
+   DESIGN TOKENS – CHO THUÊ XE MÁY TẤN ĐẠT (ĐÀ NẴNG)
+   Palette: Charcoal #17191C | Ivory #F4F0E8 | Burnt Orange #C96B32 | Stone #A9A49A
+   ========================================================================== */
+
+:root {
+  /* Brand Primary Palette */
+  --color-charcoal: #17191C;
+  --color-charcoal-elevated: #1F2227;
+  --color-charcoal-card: #24282E;
+  --color-charcoal-soft: #2D323A;
+
+  --color-ivory: #F4F0E8;
+  --color-ivory-soft: #FAF7F2;
+  --color-ivory-muted: #E6E0D4;
+
+  --color-burnt-orange: #C96B32;
+  /* Accessible contrast variants: #A34B18 on Ivory #F4F0E8 >= 4.9:1, #FAF7F2 on #A34B18 >= 5.3:1, #E5894F on Charcoal >= 6.7:1 */
+  --color-burnt-orange-deep: #A34B18;
+  --color-burnt-orange-hover: #8C3F12;
+  --color-burnt-orange-light: #E5894F;
+  --color-burnt-orange-tint: rgba(201, 107, 50, 0.14);
+
+  --color-stone: #A9A49A;
+  --color-stone-dark: #57534C;
+
+  /* Semantic Surface & Text Tokens */
+  --bg-dark: var(--color-charcoal);
+  --bg-dark-elevated: var(--color-charcoal-elevated);
+  --bg-light: var(--color-ivory);
+  --bg-light-card: var(--color-ivory-soft);
+
+  --text-on-dark: var(--color-ivory);
+  --text-on-dark-muted: var(--color-stone);
+  --text-on-light: var(--color-charcoal);
+  --text-on-light-muted: var(--color-stone-dark);
+
+  --border-dark: rgba(244, 240, 232, 0.12);
+  --border-dark-strong: rgba(244, 240, 232, 0.22);
+  --border-light: rgba(23, 25, 28, 0.12);
+  --border-light-strong: rgba(23, 25, 28, 0.22);
+
+  /* Typography */
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: clamp(1.75rem, 2.8vw, 2.35rem);
+  --text-4xl: clamp(2.15rem, 4.2vw, 3.45rem);
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.32;
+  --leading-relaxed: 1.65;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-pad: clamp(1rem, 4vw, 2.5rem);
+  --section-py: clamp(4rem, 7vw, 6.5rem);
+  --header-height: 76px;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --shadow-subtle: 0 6px 20px rgba(10, 12, 15, 0.08);
+  --shadow-card: 0 18px 40px rgba(10, 12, 15, 0.24);
+  --shadow-hero: 0 28px 64px rgba(0, 0, 0, 0.45);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 40;
+  --z-mobile-bar: 45;
+  --z-drawer: 60;
+  --z-modal: 80;
+}

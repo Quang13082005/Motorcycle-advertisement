@@ -1,0 +1,20 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Cloudflare / Wrangler local state & secrets
+.wrangler/
+.dev.vars*
+
+# Environment & secrets
+.env
+.env.*
+
+# Automated daily SEO/AEO/GEO reports (local logs)
+seo-reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
