@@ -1,7 +1,5 @@
 # Robots.txt — Cho Thuê Xe Máy Tấn Đạt (Đà Nẵng)
 # Cho phép công cụ tìm kiếm (SEO) và bot tìm kiếm AI (AEO / GEO) thu thập dữ liệu công khai.
-# Lưu ý: Sau khi trỏ tên miền chính thức trên Cloudflare Pages, bổ sung dòng:
-# Sitemap: https://<ten-mien-cua-ban>/sitemap.xml
 
 User-agent: *
 Allow: /
@@ -17,3 +15,5 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
+
+Sitemap: https://chothuexemay.quangdev.id.vn/sitemap.xml
