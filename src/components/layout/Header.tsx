@@ -1,8 +1,29 @@
 import { useEffect, useRef, useState } from 'react';
-import { Menu, MessageCircle, Phone, X } from 'lucide-react';
+import {
+  Bike,
+  ChevronRight,
+  Compass,
+  ExternalLink,
+  FileText,
+  Home,
+  MapPin,
+  Menu,
+  MessageCircle,
+  Phone,
+  PhoneCall,
+  X,
+} from 'lucide-react';
 import { BUSINESS, NAV_ITEMS } from '../../data/business';
 import { BrandMark } from '../ui/BrandMark';
 import { Button } from '../ui/Button';
+
+const DRAWER_META: Record<string, { subtitle: string; icon: typeof Home }> = {
+  '#trang-chu': { subtitle: 'Tổng quan dịch vụ tại Đà Nẵng', icon: Home },
+  '#xe-cho-thue': { subtitle: '6 dòng xe từ 100.000đ/ngày', icon: Bike },
+  '#gioi-thieu': { subtitle: 'Thông tin cửa hàng & ưu điểm', icon: Compass },
+  '#quy-dinh': { subtitle: 'CCCD, bằng lái & mức cọc', icon: FileText },
+  '#lien-he': { subtitle: '199-201 Tôn Đức Thắng • Zalo', icon: PhoneCall },
+};
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -98,12 +119,15 @@ export function Header() {
             <img
               src="/images/brand/logo-mark.svg"
               alt=""
-              width={32}
-              height={32}
+              width={36}
+              height={36}
               className="td-wordmark__logo"
               aria-hidden="true"
             />
-            <span className="td-wordmark__brand">{BUSINESS.brandName}</span>
+            <span className="td-wordmark__text">
+              <span className="td-wordmark__brand">{BUSINESS.displayName}</span>
+              <span className="td-wordmark__sub">Cho Thuê Xe Máy • Đà Nẵng</span>
+            </span>
           </span>
           <button
             type="button"
@@ -115,48 +139,98 @@ export function Header() {
             aria-label="Đóng menu"
             tabIndex={menuOpen ? 0 : -1}
           >
-            <X size={22} aria-hidden="true" />
+            <X size={20} aria-hidden="true" />
           </button>
         </div>
 
         <nav aria-label="Liên kết nhanh trên di động">
+          <p className="td-drawer__section-label">Điều hướng nhanh</p>
           <ul className="td-drawer__list">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.href}>
-                <a
-                  className="td-drawer__link"
-                  href={item.href}
-                  onClick={closeMenu}
-                  tabIndex={menuOpen ? 0 : -1}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
+            {NAV_ITEMS.map((item) => {
+              const meta = DRAWER_META[item.href] ?? { subtitle: item.label, icon: ChevronRight };
+              const IconComp = meta.icon;
+              return (
+                <li key={item.href}>
+                  <a
+                    className="td-drawer__link"
+                    href={item.href}
+                    onClick={closeMenu}
+                    tabIndex={menuOpen ? 0 : -1}
+                  >
+                    <span className="td-drawer__link-icon" aria-hidden="true">
+                      <IconComp size={16} />
+                    </span>
+                    <span className="td-drawer__link-text">
+                      <span className="td-drawer__link-title">{item.label}</span>
+                      <span className="td-drawer__link-sub">{meta.subtitle}</span>
+                    </span>
+                    <ChevronRight size={16} className="td-drawer__link-arrow" aria-hidden="true" />
+                  </a>
+                </li>
+              );
+            })}
           </ul>
+
+          <div className="td-drawer__quick">
+            <a
+              className="td-drawer__quick-chip"
+              href="#quy-trinh"
+              onClick={closeMenu}
+              tabIndex={menuOpen ? 0 : -1}
+            >
+              Quy trình 4 bước
+            </a>
+            <a
+              className="td-drawer__quick-chip"
+              href="#hoi-dap"
+              onClick={closeMenu}
+              tabIndex={menuOpen ? 0 : -1}
+            >
+              Câu hỏi thường gặp
+            </a>
+          </div>
         </nav>
 
-        <div className="td-drawer__cta">
-          <Button
-            variant="primary"
-            size="md"
-            href={BUSINESS.phoneHref}
-            icon={<Phone size={17} />}
-            tabIndex={menuOpen ? 0 : -1}
-          >
-            Gọi {BUSINESS.phoneDisplay}
-          </Button>
-          <Button
-            variant="zalo"
-            size="md"
-            href={BUSINESS.zaloHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            icon={<MessageCircle size={17} />}
-            tabIndex={menuOpen ? 0 : -1}
-          >
-            Chat qua Zalo
-          </Button>
+        <div className="td-drawer__footer">
+          <div className="td-drawer__store">
+            <p className="td-drawer__store-row">
+              <MapPin size={15} aria-hidden="true" />
+              <span>{BUSINESS.address}</span>
+            </p>
+            <a
+              href={BUSINESS.googleMapsDirectionsHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="td-drawer__map-link"
+              tabIndex={menuOpen ? 0 : -1}
+            >
+              <span>Xem chỉ đường Google Maps</span>
+              <ExternalLink size={13} aria-hidden="true" />
+            </a>
+          </div>
+
+          <div className="td-drawer__cta">
+            <Button
+              variant="primary"
+              size="md"
+              href={BUSINESS.phoneHref}
+              icon={<Phone size={17} />}
+              tabIndex={menuOpen ? 0 : -1}
+            >
+              Gọi {BUSINESS.phoneDisplay}
+            </Button>
+            <Button
+              variant="zalo"
+              size="md"
+              href={BUSINESS.zaloHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              icon={<MessageCircle size={17} />}
+              tabIndex={menuOpen ? 0 : -1}
+            >
+              Chat qua Zalo
+            </Button>
+          </div>
         </div>
       </aside>
     </>
