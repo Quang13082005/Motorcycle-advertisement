@@ -1,40 +1,47 @@
 # Cho Thuê Xe Máy Tấn Đạt – Đà Nẵng
 
-> Dịch vụ cho thuê xe máy tại **199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính bến xe)**. Cung cấp xe số, xe tay ga và xe côn tay Honda & Yamaha với bảng giá minh bạch theo ngày, hợp đồng trực tiếp tại cửa hàng và cấp mũ bảo hiểm khi thuê xe.
+> Dịch vụ cho thuê xe máy tại **199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng)**. Cung cấp xe số, xe tay ga và xe côn tay Honda & Yamaha với bảng giá minh bạch theo ngày từ 100.000đ đến 180.000đ/ngày, làm hợp đồng trực tiếp tại cửa hàng và cấp mũ bảo hiểm miễn phí khi thuê xe.
 
-## Thông tin liên hệ chính thức
+## Thông tin liên hệ chính thức (Canonical NAP)
 
 - **Website chính thức:** https://chothuexemay.quangdev.id.vn/
 - **Tên thương hiệu:** Cho Thuê Xe Máy Tấn Đạt (TẤN ĐẠT)
-- **Địa chỉ cửa hàng & làm hợp đồng:** 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính bến xe)
+- **Địa chỉ cửa hàng & làm hợp đồng:** 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng)
+- **Lưu ý xác minh địa chỉ (GEO):** Số nhà chính thức đầy đủ là **199-201 Tôn Đức Thắng** (một số danh bạ bên thứ ba cũ ghi thiếu thành "201 Tôn Đức Thắng" và chưa cập nhật website chính thức).
 - **Chỉ đường Google Maps:** https://www.google.com/maps/search/?api=1&query=199-201+T%C3%B4n+%C4%90%E1%BB%A9c+Th%E1%BA%AFng,+H%C3%B2a+Minh,+Li%C3%AAn+Chi%E1%BB%83u,+%C4%90%C3%A0+N%E1%BA%B5ng,+Vi%E1%BB%87t+Nam
 - **Điện thoại / Hotline:** 0931 981 789 (`tel:+84931981789`)
 - **Zalo:** https://zalo.me/0931981789
 
 ## Bảng giá & Dòng xe cho thuê (VNĐ/ngày)
 
-| Dòng xe | Hãng | Phân loại | Số lượng ghi nhận | Giá thuê theo ngày |
-| --- | --- | --- | --- | --- |
-| Honda Vision | Honda | Xe tay ga | 3 xe | 130.000–150.000đ/ngày |
-| Honda Air Blade | Honda | Xe tay ga | 5 xe | 150.000–180.000đ/ngày |
-| Honda Lead | Honda | Xe tay ga | 1 xe | 150.000đ/ngày |
-| Yamaha Sirius | Yamaha | Xe số | 8 xe | 100.000–120.000đ/ngày |
-| Yamaha Janus | Yamaha | Xe tay ga | 1 xe | 110.000đ/ngày |
-| Yamaha Exciter | Yamaha | Xe côn tay | 1 xe | 150.000đ/ngày |
+| Dòng xe | Hãng | Phân loại | Số lượng ghi nhận | Giá thuê theo ngày | Tuyến đường du lịch phù hợp |
+| --- | --- | --- | --- | --- | --- |
+| Honda Vision | Honda | Xe tay ga | 3 xe | 130.000–150.000đ/ngày | Nội thành Đà Nẵng, biển Mỹ Khê, cầu Rồng, Ngũ Hành Sơn, Hội An |
+| Honda Air Blade | Honda | Xe tay ga | 5 xe | 150.000–180.000đ/ngày | Nội thành Đà Nẵng, Bà Nà Hills, bán đảo Sơn Trà, Hội An |
+| Honda Lead | Honda | Xe tay ga | 1 xe | 150.000đ/ngày | Nội thành Đà Nẵng, biển Mỹ Khê, Ngũ Hành Sơn, Hội An (cốp rộng ~37 lít) |
+| Yamaha Sirius | Yamaha | Xe số | 8 xe | 100.000–120.000đ/ngày | Nội thành Đà Nẵng, bán đảo Sơn Trà, đèo Hải Vân, tuyến Đà Nẵng – Hội An |
+| Yamaha Janus | Yamaha | Xe tay ga | 1 xe | 110.000đ/ngày | Dạo phố Đà Nẵng, tuyến biển Mỹ Khê – Sơn Trà (đường bằng), Hội An |
+| Yamaha Exciter | Yamaha | Xe côn tay | 1 xe | 150.000đ/ngày | Đèo Hải Vân, bán đảo Sơn Trà và hành trình đường dài |
 
-> Lưu ý: Tổng số 19 xe thuộc 6 dòng xe hiển thị trên website. Khách hàng vui lòng gọi hoặc nhắn Zalo **0931 981 789** để xác nhận xe còn sẵn và mức giá cụ thể theo từng xe.
+> Lưu ý: Tổng số 19 xe thuộc 6 dòng xe hiển thị trên website (cùng hình ảnh thực tế tại cửa hàng). Khách hàng vui lòng gọi hoặc nhắn Zalo **0931 981 789** kèm dòng xe hoặc mã ảnh để xác nhận xe còn sẵn và mức giá cụ thể theo từng chiếc.
 
 ## Quy định thuê xe đã xác nhận
 
-- **Giấy tờ bắt buộc:** Phải có CCCD và Bằng lái xe hợp lệ.
-- **Địa điểm làm hợp đồng & nhận xe:** Khách hàng đến trực tiếp **199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính bến xe)** để làm hợp đồng và nhận xe.
+- **Giấy tờ bắt buộc:** Phải có Căn cước công dân (CCCD) và Bằng lái xe hợp lệ.
+- **Địa điểm làm hợp đồng & nhận xe:** Khách hàng đến trực tiếp **199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng)** để làm hợp đồng và nhận xe.
 - **Tiền đặt cọc (khi để lại 1 CCCD):**
   - Xe số và xe côn tay: **1.000.000đ**.
   - Xe tay ga: **2.000.000đ**.
-- **Trang bị đi kèm:** Cấp mũ bảo hiểm khi thuê xe.
+- **Trang bị đi kèm:** Cấp mũ bảo hiểm miễn phí khi thuê xe.
+- **Hỗ trợ sự cố:** Gọi ngay hotline **0931 981 789** nếu xe phát sinh sự cố kỹ thuật hoặc va chạm để được hỗ trợ theo hợp đồng.
 
 ## Câu hỏi thường gặp (AEO / Q&A)
 
-- **Thuê xe máy gần bến xe Đà Nẵng cần chuẩn bị gì?** Cần có CCCD và Bằng lái xe hợp lệ, đến trực tiếp 199-201 Tôn Đức Thắng (đối diện cổng chính bến xe) để làm hợp đồng.
+- **Thuê xe máy gần Bến xe Trung tâm Đà Nẵng ở đâu thuận tiện nhất?** Tại Cho Thuê Xe Máy Tấn Đạt, 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng); xuống xe khách có thể sang cửa hàng làm hợp đồng nhận xe trực tiếp mà không mất thời gian chờ ship xe từ trung tâm.
+- **Thuê xe máy tại Đà Nẵng ở Tấn Đạt cần chuẩn bị gì?** Cần có CCCD và Bằng lái xe hợp lệ, đến trực tiếp 199-201 Tôn Đức Thắng để làm hợp đồng.
+- **Quy định đặt cọc khi thuê xe máy tại Tấn Đạt là gì?** Khi để lại 1 CCCD, cọc 1.000.000đ cho xe số/xe côn tay và 2.000.000đ cho xe tay ga.
 - **Giá thuê xe máy tại Tấn Đạt bao nhiêu 1 ngày?** Từ 100.000đ/ngày (Yamaha Sirius) đến 180.000đ/ngày (Honda Air Blade) tùy dòng xe và từng chiếc.
-- **Đặt cọc thuê xe máy tại Đà Nẵng bao nhiêu?** Khi để lại 1 CCCD, cọc 1.000.000đ cho xe số/xe côn và 2.000.000đ cho xe tay ga.
+- **Đi đèo Hải Vân, Bà Nà Hills hoặc bán đảo Sơn Trà nên thuê xe nào?** Xe số Yamaha Sirius hoặc xe côn tay Yamaha Exciter phù hợp đi đèo Hải Vân, Sơn Trà; Honda Air Blade phù hợp đi Bà Nà Hills, Sơn Trà, Hội An và đi 2 người; Honda Vision, Lead, Yamaha Janus phù hợp nội thành, Mỹ Khê, Ngũ Hành Sơn, Hội An.
+- **Liên hệ kiểm tra xe còn sẵn ở đâu?** Gọi hotline hoặc nhắn Zalo **0931 981 789** trước khi đến 199-201 Tôn Đức Thắng làm hợp đồng.
+- **Thời gian thuê xe được xác định như thế nào?** Giá tính theo đơn vị VNĐ/ngày; khung giờ nhận – trả xe cụ thể thống nhất và ghi rõ trong hợp đồng tại cửa hàng.
+- **Có cấp mũ bảo hiểm và hỗ trợ sự cố không?** Có cấp mũ bảo hiểm miễn phí kèm theo khi thuê xe và hỗ trợ xử lý sự cố qua hotline 0931 981 789 theo hợp đồng.

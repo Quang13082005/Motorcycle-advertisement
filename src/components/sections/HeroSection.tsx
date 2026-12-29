@@ -55,6 +55,8 @@ export function HeroSection() {
             {HERO_CONTENT.headline}
           </h1>
 
+          <p className="td-hero__slogan">{HERO_CONTENT.slogan}</p>
+
           <p className="td-hero__desc">{HERO_CONTENT.description}</p>
 
           <div className="td-hero__cta-group">

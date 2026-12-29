@@ -761,11 +761,18 @@ ol {
   line-height: 1.1;
   letter-spacing: -0.028em;
   color: var(--color-ivory);
-  max-width: 17ch;
+  max-width: 19ch;
+}
+
+.td-hero__slogan {
+  margin-top: 0.75rem;
+  font-size: clamp(1.08rem, 1.6vw, 1.25rem);
+  font-weight: 600;
+  color: var(--color-burnt-orange-light);
 }
 
 .td-hero__desc {
-  margin-top: 1.2rem;
+  margin-top: 0.9rem;
   font-size: clamp(1.02rem, 1.4vw, 1.14rem);
   color: var(--color-stone);
   max-width: 54ch;

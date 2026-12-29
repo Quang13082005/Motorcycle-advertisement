@@ -6,7 +6,8 @@ export interface NavItem {
 export const BUSINESS = {
   brandName: 'Cho Thuê Xe Máy Tấn Đạt',
   displayName: 'TẤN ĐẠT',
-  address: '199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính bến xe)',
+  address:
+    '199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng)',
   googleMapsDirectionsHref:
     'https://www.google.com/maps/search/?api=1&query=199-201+T%C3%B4n+%C4%90%E1%BB%A9c+Th%E1%BA%AFng,+H%C3%B2a+Minh,+Li%C3%AAn+Chi%E1%BB%83u,+%C4%90%C3%A0+N%E1%BA%B5ng,+Vi%E1%BB%87t+Nam',
   phoneDisplay: '0931 981 789',
@@ -25,10 +26,11 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const HERO_CONTENT = {
-  eyebrow: '199-201 Tôn Đức Thắng • Đối diện cổng chính bến xe',
-  headline: 'Chủ động hành trình – Tự do khám phá Đà Nẵng.',
+  eyebrow: '199-201 Tôn Đức Thắng, Liên Chiểu • Đối diện cổng chính Bến xe Trung tâm Đà Nẵng',
+  headline: 'Cho Thuê Xe Máy Đà Nẵng – Tấn Đạt',
+  slogan: 'Chủ động hành trình – Tự do khám phá Đà Nẵng.',
   description:
-    'Khám phá các dòng xe số, xe tay ga và xe côn tay từ 100.000đ/ngày tại Cho Thuê Xe Máy Tấn Đạt. Cấp mũ bảo hiểm khi thuê xe, làm hợp đồng trực tiếp tại cửa hàng.',
+    'Thuê xe máy gần Bến xe Trung tâm Đà Nẵng từ 100.000đ/ngày với xe số Yamaha Sirius, xe tay ga Honda Vision, Air Blade, Lead, Yamaha Janus và xe côn tay Yamaha Exciter. Làm hợp đồng trực tiếp tại cửa hàng, cấp mũ bảo hiểm khi thuê xe.',
   ctaCall: 'Gọi 0931 981 789',
   ctaZalo: 'Nhắn Zalo ngay',
   ctaExplore: 'Khám phá các dòng xe',

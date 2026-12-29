@@ -23,7 +23,7 @@ export function FAQSection() {
             theme="light"
             eyebrow="Câu hỏi thường gặp"
             title="Giải đáp nhanh trước khi thuê xe"
-            description="Những câu hỏi phổ biến về thủ tục, liên hệ, giá thuê, thời gian và đặt cọc tại Đà Nẵng."
+            description="Những câu hỏi du khách thường tìm về thủ tục, giấy tờ, đặt cọc, bảng giá theo ngày và chọn xe đi đèo Hải Vân, Bà Nà Hills, Hội An tại Đà Nẵng."
           />
 
           <div className="td-faq-aside-box">

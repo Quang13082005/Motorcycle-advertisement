@@ -42,8 +42,8 @@ export function AboutSection() {
             headingId="td-about-title"
             theme="light"
             eyebrow="Giới thiệu dịch vụ"
-            title="Cho Thuê Xe Máy Tấn Đạt tại Đà Nẵng"
-            description="Cho Thuê Xe Máy Tấn Đạt phục vụ nhu cầu thuê xe máy di chuyển tại Đà Nẵng với các dòng xe Honda & Yamaha, mức giá theo ngày rõ ràng từ 100.000đ đến 180.000đ/ngày và cấp mũ bảo hiểm kèm theo khi thuê xe."
+            title="Cho Thuê Xe Máy Tấn Đạt – Liên Chiểu, Đà Nẵng"
+            description="Cho Thuê Xe Máy Tấn Đạt tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu (đối diện cổng chính Bến xe Trung tâm Đà Nẵng) phục vụ du khách nhận xe trực tiếp đi nội thành, biển Mỹ Khê, bán đảo Sơn Trà, đèo Hải Vân, Bà Nà Hills và Hội An. Giá thuê rõ ràng từ 100.000đ đến 180.000đ/ngày và cấp mũ bảo hiểm khi thuê xe."
           />
 
           <div className="td-about__points">
