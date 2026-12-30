@@ -28,7 +28,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-pricing',
     question: 'Giá thuê xe máy theo ngày tại Cho Thuê Xe Máy Tấn Đạt là bao nhiêu?',
     answer:
-      'Giá thuê tính theo đơn vị VNĐ/ngày từ 100.000đ đến 180.000đ/ngày tùy dòng xe: Yamaha Sirius 100.000–120.000đ/ngày, Yamaha Janus 110.000đ/ngày, Honda Vision 130.000–150.000đ/ngày, Honda Lead 150.000đ/ngày, Yamaha Exciter 150.000đ/ngày và Honda Air Blade 150.000–180.000đ/ngày.',
+      'Giá thuê tính theo đơn vị VNĐ/ngày từ 100.000đ đến 180.000đ/ngày tùy dòng xe: Yamaha Sirius 100.000–120.000đ/ngày, Honda Vision 130.000–150.000đ/ngày, Honda Lead 150.000đ/ngày, Yamaha Janus 150.000đ/ngày, Yamaha Exciter 150.000đ/ngày và Honda Air Blade 150.000–180.000đ/ngày.',
   },
   {
     id: 'faq-routes',
