@@ -54,4 +54,10 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       'Khách hàng được cấp mũ bảo hiểm miễn phí kèm theo khi thuê xe và kiểm tra ngoại quan xe cùng cửa hàng trước khi nhận. Nếu phát sinh sự cố kỹ thuật hoặc va chạm trong quá trình di chuyển, bạn gọi ngay hotline 0931 981 789 để được hỗ trợ xử lý theo nội dung hợp đồng.',
   },
+  {
+    id: 'faq-airport-station',
+    question: 'Khách từ Sân bay Đà Nẵng, Ga Đà Nẵng hoặc Bến xe nhận xe tại Tấn Đạt như thế nào?',
+    answer:
+      'Cửa hàng Cho Thuê Xe Máy Tấn Đạt tọa lạc tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng). Du khách xuống xe tại bến xe có thể đi bộ qua đường đến thẳng cửa hàng xem xe, còn khách di chuyển từ Sân bay Đà Nẵng hoặc Ga Đà Nẵng vui lòng gọi hoặc nhắn Zalo 0931 981 789 để kiểm tra xe còn sẵn trước khi đến 199-201 Tôn Đức Thắng làm hợp đồng và nhận xe.',
+  },
 ];
