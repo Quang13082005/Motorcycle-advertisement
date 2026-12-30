@@ -22,7 +22,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-deposit',
     question: 'Quy định đặt cọc khi thuê xe máy tại Tấn Đạt là gì?',
     answer:
-      'Khi để lại 1 CCCD làm thủ tục thuê xe, mức đặt cọc là 1.000.000đ đối với xe số và xe côn tay, và 2.000.000đ đối với xe tay ga. Khi thuê xe khách hàng được cấp mũ bảo hiểm miễn phí kèm theo.',
+      'Nếu để lại 2 CCCD làm thủ tục thuê xe, khách hàng không cần đặt cọc tiền. Trường hợp để lại 1 CCCD, mức đặt cọc là 1.000.000đ đối với xe số và xe côn tay, và 2.000.000đ đối với xe tay ga. Khi thuê xe khách hàng được cấp mũ bảo hiểm miễn phí kèm theo.',
   },
   {
     id: 'faq-pricing',
@@ -44,9 +44,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'faq-duration',
-    question: 'Thời gian thuê xe được xác định như thế nào?',
+    question: 'Giờ mở cửa của cửa hàng và thời gian thuê xe được xác định như thế nào?',
     answer:
-      'Giá niêm yết theo đơn vị ngày (VNĐ/ngày). Khung giờ nhận – trả xe dự kiến và thời gian tính thuê cụ thể sẽ được trao đổi trước qua 0931 981 789 và ghi rõ khi hai bên làm hợp đồng trực tiếp tại cửa hàng.',
+      'Cửa hàng Cho Thuê Xe Máy Tấn Đạt mở cửa từ 05:00 đến 20:30 hằng ngày (Thứ Hai đến Chủ Nhật). Giá thuê niêm yết theo đơn vị ngày (VNĐ/ngày); khung giờ nhận – trả xe dự kiến và thời gian tính thuê cụ thể sẽ được trao đổi trước qua 0931 981 789 và ghi rõ khi hai bên làm hợp đồng trực tiếp tại cửa hàng.',
   },
   {
     id: 'faq-helmet-support',

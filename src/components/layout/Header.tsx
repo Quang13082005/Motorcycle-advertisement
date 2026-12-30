@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import {
   Bike,
   ChevronRight,
+  Clock,
   Compass,
   ExternalLink,
   FileText,
@@ -196,6 +197,10 @@ export function Header() {
             <p className="td-drawer__store-row">
               <MapPin size={15} aria-hidden="true" />
               <span>{BUSINESS.address}</span>
+            </p>
+            <p className="td-drawer__store-row">
+              <Clock size={15} aria-hidden="true" />
+              <span>Mở cửa: {BUSINESS.openingHoursDisplay}</span>
             </p>
             <a
               href={BUSINESS.googleMapsDirectionsHref}

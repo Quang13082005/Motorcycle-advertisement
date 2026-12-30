@@ -1,4 +1,4 @@
-import { ArrowUp, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ArrowUp, Clock, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS, NAV_ITEMS } from '../../data/business';
 import { BrandMark } from '../ui/BrandMark';
 
@@ -15,6 +15,10 @@ export function Footer() {
           <p className="td-footer__area">
             <MapPin size={16} aria-hidden="true" />
             <span>{BUSINESS.address}</span>
+          </p>
+          <p className="td-footer__area">
+            <Clock size={16} aria-hidden="true" />
+            <span>Giờ mở cửa: {BUSINESS.openingHoursDisplay}</span>
           </p>
         </div>
 

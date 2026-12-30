@@ -23,10 +23,12 @@ export const RENTAL_POLICY_GROUPS: PolicyGroup[] = [
     id: 'deposit',
     order: '02',
     title: 'Tiền đặt cọc',
-    summary: 'Mức tiền đặt cọc áp dụng khi khách hàng để lại 1 CCCD làm thủ tục thuê xe.',
+    summary:
+      'Mức tiền đặt cọc linh hoạt theo số lượng CCCD khách hàng để lại khi làm thủ tục thuê xe.',
     confirmedDetails: [
-      'Xe số và xe côn: đặt cọc 1.000.000đ (khi để 1 CCCD).',
-      'Xe tay ga: đặt cọc 2.000.000đ (khi để 1 CCCD).',
+      'Để lại 2 CCCD: không cần đặt cọc tiền.',
+      'Để lại 1 CCCD (xe số và xe côn): đặt cọc 1.000.000đ.',
+      'Để lại 1 CCCD (xe tay ga): đặt cọc 2.000.000đ.',
     ],
     guidanceText: '',
   },
@@ -44,11 +46,12 @@ export const RENTAL_POLICY_GROUPS: PolicyGroup[] = [
   {
     id: 'duration',
     order: '04',
-    title: 'Thời gian thuê',
-    summary: 'Giá thuê được tính theo đơn vị VNĐ/ngày; thời điểm nhận và trả xe được ghi rõ trong hợp đồng.',
+    title: 'Giờ mở cửa & thời gian thuê',
+    summary:
+      'Cửa hàng mở cửa 05:00–20:30 hằng ngày; giá thuê tính theo đơn vị VNĐ/ngày và thời điểm nhận – trả xe được ghi rõ trong hợp đồng.',
     confirmedDetails: null,
     guidanceText:
-      'Trao đổi trước lịch trình nhận – trả xe dự kiến qua số 0931 981 789 hoặc tại cửa hàng khi làm hợp đồng.',
+      'Trao đổi trước lịch trình nhận – trả xe dự kiến (trong khung giờ 05:00–20:30) qua số 0931 981 789 hoặc tại cửa hàng khi làm hợp đồng.',
   },
   {
     id: 'care',

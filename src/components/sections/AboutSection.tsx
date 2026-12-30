@@ -52,6 +52,10 @@ export function AboutSection() {
               <p>{BUSINESS.address}</p>
             </div>
             <div className="td-about__point">
+              <span className="td-about__point-label">Giờ mở cửa</span>
+              <p>{BUSINESS.openingHoursDisplay}</p>
+            </div>
+            <div className="td-about__point">
               <span className="td-about__point-label">Hotline &amp; Zalo</span>
               <p>{BUSINESS.phoneDisplay}</p>
             </div>

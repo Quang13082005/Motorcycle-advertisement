@@ -28,11 +28,13 @@ export function PolicySection() {
           <div className="td-policy__callout" role="note">
             <Info size={18} aria-hidden="true" />
             <div>
-              <strong>Mức cọc rõ ràng khi để 1 CCCD</strong>
+              <strong>Mức cọc rõ ràng theo CCCD</strong>
               <p>
-                Đặt cọc <strong>1.000.000đ</strong> đối với xe số và xe côn;{' '}
-                <strong>2.000.000đ</strong> đối với xe tay ga. Mũ bảo hiểm được cấp kèm khi thuê
-                xe. Hotline hỗ trợ: <strong>{BUSINESS.phoneDisplay}</strong>.
+                Để lại <strong>2 CCCD</strong> được <strong>miễn đặt cọc tiền</strong>; nếu để{' '}
+                <strong>1 CCCD</strong>, đặt cọc <strong>1.000.000đ</strong> (xe số/xe côn) hoặc{' '}
+                <strong>2.000.000đ</strong> (xe tay ga). Mở cửa{' '}
+                <strong>{BUSINESS.openingHoursShort}</strong>, cấp mũ bảo hiểm khi thuê xe. Hotline:{' '}
+                <strong>{BUSINESS.phoneDisplay}</strong>.
               </p>
             </div>
           </div>

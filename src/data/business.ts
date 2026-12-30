@@ -8,6 +8,8 @@ export const BUSINESS = {
   displayName: 'TẤN ĐẠT',
   address:
     '199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng)',
+  openingHoursDisplay: '05:00–20:30 hằng ngày (Thứ 2 – Chủ Nhật)',
+  openingHoursShort: '05:00–20:30 hằng ngày',
   googleMapsDirectionsHref:
     'https://www.google.com/maps/search/?api=1&query=199-201+T%C3%B4n+%C4%90%E1%BB%A9c+Th%E1%BA%AFng,+H%C3%B2a+Minh,+Li%C3%AAn+Chi%E1%BB%83u,+%C4%90%C3%A0+N%E1%BA%B5ng,+Vi%E1%BB%87t+Nam',
   phoneDisplay: '0931 981 789',
@@ -30,7 +32,7 @@ export const HERO_CONTENT = {
   headline: 'Cho Thuê Xe Máy Đà Nẵng – Tấn Đạt',
   slogan: 'Chủ động hành trình – Tự do khám phá Đà Nẵng.',
   description:
-    'Thuê xe máy gần Bến xe Trung tâm Đà Nẵng từ 100.000đ/ngày với xe số Yamaha Sirius, xe tay ga Honda Vision, Air Blade, Lead, Yamaha Janus và xe côn tay Yamaha Exciter. Làm hợp đồng trực tiếp tại cửa hàng, cấp mũ bảo hiểm khi thuê xe.',
+    'Mở cửa 05:00–20:30 hằng ngày tại đối diện cổng chính Bến xe Trung tâm Đà Nẵng, giá từ 100.000đ/ngày (Sirius, Vision, Air Blade, Lead, Janus, Exciter). Làm hợp đồng trực tiếp, để lại 2 CCCD miễn đặt cọc tiền và cấp mũ bảo hiểm khi thuê xe.',
   ctaCall: 'Gọi 0931 981 789',
   ctaZalo: 'Nhắn Zalo ngay',
   ctaExplore: 'Khám phá các dòng xe',
@@ -61,16 +63,16 @@ export const VERIFIED_BENEFITS: BenefitItem[] = [
   {
     id: 'clear-contract-deposit',
     icon: 'clipboard',
-    title: 'Hợp đồng & đặt cọc rõ ràng',
+    title: 'Hợp đồng & đặt cọc linh hoạt',
     description:
-      'Khách hàng có CCCD và bằng lái xe, đến cửa hàng làm hợp đồng; cọc 1.000.000đ (xe số/xe côn) hoặc 2.000.000đ (xe ga) khi để 1 CCCD.',
+      'Khách hàng có CCCD và bằng lái xe, đến cửa hàng làm hợp đồng; để lại 2 CCCD không cần cọc tiền, hoặc để 1 CCCD cọc 1.000.000đ (xe số/xe côn) hay 2.000.000đ (xe ga).',
   },
   {
     id: 'confirmed-location',
     icon: 'mapPin',
     title: 'Ngay đối diện cổng chính bến xe',
     description:
-      'Địa chỉ 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng – dễ tìm đường và thuận tiện ghé nhận xe.',
+      'Địa chỉ 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng – mở cửa 05:00–20:30 hằng ngày, dễ tìm đường và thuận tiện ghé nhận xe.',
   },
 ];
 
@@ -87,14 +89,14 @@ export const RENTAL_PROCESS: ProcessStep[] = [
     icon: 'message',
     title: 'Liên hệ qua điện thoại / Zalo',
     description:
-      'Gọi trực tiếp 0931 981 789 hoặc nhắn Zalo để kiểm tra xe còn sẵn và được tư vấn dòng xe phù hợp.',
+      'Gọi trực tiếp 0931 981 789 hoặc nhắn Zalo (khung giờ mở cửa 05:00–20:30) để kiểm tra xe còn sẵn và được tư vấn dòng xe phù hợp.',
   },
   {
     number: '02',
     icon: 'compass',
-    title: 'Chuẩn bị CCCD, bằng lái xe & tiền cọc',
+    title: 'Chuẩn bị CCCD, bằng lái xe & phương án cọc',
     description:
-      'Mang theo CCCD và bằng lái xe hợp lệ; mức cọc khi để 1 CCCD là 1.000.000đ với xe số/xe côn hoặc 2.000.000đ với xe tay ga.',
+      'Mang theo CCCD và bằng lái xe hợp lệ; để lại 2 CCCD được miễn cọc tiền, hoặc để 1 CCCD đặt cọc 1.000.000đ (xe số/xe côn) hay 2.000.000đ (xe tay ga).',
   },
   {
     number: '03',

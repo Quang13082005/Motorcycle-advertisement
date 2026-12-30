@@ -1,4 +1,4 @@
-import { ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Clock, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS } from '../../data/business';
 import { useScrollReveal } from '../../hooks/useMotionPreferences';
 import { Button } from '../ui/Button';
@@ -31,6 +31,13 @@ export function ContactSection() {
                 <dd>
                   <MapPin size={16} aria-hidden="true" />
                   <span>{BUSINESS.address}</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Giờ mở cửa</dt>
+                <dd>
+                  <Clock size={16} aria-hidden="true" />
+                  <span>{BUSINESS.openingHoursDisplay}</span>
                 </dd>
               </div>
               <div>
