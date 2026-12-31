@@ -11,7 +11,7 @@ export const BUSINESS = {
   openingHoursDisplay: '05:00–20:30 hằng ngày (Thứ 2 – Chủ Nhật)',
   openingHoursShort: '05:00–20:30 hằng ngày',
   googleMapsDirectionsHref:
-    'https://www.google.com/maps/search/?api=1&query=199-201+T%C3%B4n+%C4%90%E1%BB%A9c+Th%E1%BA%AFng,+H%C3%B2a+Minh,+Li%C3%AAn+Chi%E1%BB%83u,+%C4%90%C3%A0+N%E1%BA%B5ng,+Vi%E1%BB%87t+Nam',
+    'https://www.google.com/maps/place/Cho+thu%C3%AA+xe+m%C3%A1y+T%E1%BA%A5n+%C4%90%E1%BA%A1t/@16.0569425,108.172269,17z/data=!3m1!4b1!4m6!3m5!1s0x314219413ec74911:0xa41c45eedbae6d48!8m2!3d16.0569425!4d108.172269!16s%2Fg%2F11_1jdb0sp?hl=vi',
   phoneDisplay: '0931 981 789',
   phoneHref: 'tel:+84931981789',
   zaloDisplay: '0931 981 789',
