@@ -23,10 +23,16 @@ const DRAWER_META: Record<string, { subtitle: string; icon: typeof Home }> = {
   '#xe-cho-thue': { subtitle: '6 dòng xe từ 100.000đ/ngày', icon: Bike },
   '#gioi-thieu': { subtitle: 'Thông tin cửa hàng & ưu điểm', icon: Compass },
   '#quy-dinh': { subtitle: 'CCCD, bằng lái & mức cọc', icon: FileText },
+  '#cam-nang-cung-duong': { subtitle: 'Đèo Hải Vân, Bà Nà, Sơn Trà, Hội An', icon: Compass },
   '#lien-he': { subtitle: '199-201 Tôn Đức Thắng • Zalo', icon: PhoneCall },
 };
 
-export function Header() {
+interface HeaderProps {
+  isSubpage?: boolean;
+}
+
+export function Header({ isSubpage = false }: HeaderProps) {
+  const resolveHref = (href: string) => (isSubpage && href.startsWith('#') ? `/${href}` : href);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const menuBtnRef = useRef<HTMLButtonElement | null>(null);
@@ -62,13 +68,13 @@ export function Header() {
     <>
       <header className={`td-header ${scrolled ? 'td-header--scrolled' : ''}`}>
         <div className="td-container td-header__inner">
-          <BrandMark />
+          <BrandMark href={isSubpage ? '/' : '#trang-chu'} />
 
           <nav className="td-nav" aria-label="Điều hướng chính">
             <ul className="td-nav__list">
               {NAV_ITEMS.map((item) => (
                 <li key={item.href}>
-                  <a className="td-nav__link" href={item.href}>
+                  <a className="td-nav__link" href={resolveHref(item.href)}>
                     {item.label}
                   </a>
                 </li>
@@ -85,7 +91,7 @@ export function Header() {
               <Phone size={15} aria-hidden="true" />
               <span>{BUSINESS.phoneDisplay}</span>
             </a>
-            <Button variant="primary" size="sm" href="#lien-he">
+            <Button variant="primary" size="sm" href={resolveHref('#lien-he')}>
               Liên hệ thuê xe
             </Button>
             <button
@@ -154,7 +160,7 @@ export function Header() {
                 <li key={item.href}>
                   <a
                     className="td-drawer__link"
-                    href={item.href}
+                    href={resolveHref(item.href)}
                     onClick={closeMenu}
                     tabIndex={menuOpen ? 0 : -1}
                   >
@@ -175,7 +181,7 @@ export function Header() {
           <div className="td-drawer__quick">
             <a
               className="td-drawer__quick-chip"
-              href="#quy-trinh"
+              href={resolveHref('#quy-trinh')}
               onClick={closeMenu}
               tabIndex={menuOpen ? 0 : -1}
             >
@@ -183,7 +189,7 @@ export function Header() {
             </a>
             <a
               className="td-drawer__quick-chip"
-              href="#hoi-dap"
+              href={resolveHref('#hoi-dap')}
               onClick={closeMenu}
               tabIndex={menuOpen ? 0 : -1}
             >

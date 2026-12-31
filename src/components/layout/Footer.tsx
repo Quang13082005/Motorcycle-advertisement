@@ -2,12 +2,18 @@ import { ArrowUp, Clock, ExternalLink, MapPin, MessageCircle, Phone } from 'luci
 import { BUSINESS, NAV_ITEMS } from '../../data/business';
 import { BrandMark } from '../ui/BrandMark';
 
-export function Footer() {
+interface FooterProps {
+  isSubpage?: boolean;
+}
+
+export function Footer({ isSubpage = false }: FooterProps) {
+  const resolveHref = (href: string) => (isSubpage && href.startsWith('#') ? `/${href}` : href);
+
   return (
     <footer className="td-footer">
       <div className="td-container td-footer__grid">
         <div className="td-footer__brand">
-          <BrandMark subtitle={BUSINESS.brandName} />
+          <BrandMark subtitle={BUSINESS.brandName} href={isSubpage ? '/' : '#trang-chu'} />
           <p className="td-footer__intro">
             Dịch vụ cho thuê xe máy tại Đà Nẵng (làm hợp đồng tại cửa hàng, cấp mũ bảo hiểm khi
             thuê xe), giá thuê theo ngày từ 100.000đ đến 180.000đ/ngày.
@@ -27,7 +33,7 @@ export function Footer() {
           <ul>
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <a href={item.href}>{item.label}</a>
+                <a href={resolveHref(item.href)}>{item.label}</a>
               </li>
             ))}
           </ul>
@@ -59,7 +65,7 @@ export function Footer() {
               </a>
             </li>
           </ul>
-          <a href="#trang-chu" className="td-back-top">
+          <a href={isSubpage ? '#top' : '#trang-chu'} className="td-back-top">
             <ArrowUp size={15} aria-hidden="true" />
             <span>Lên đầu trang</span>
           </a>

@@ -5,9 +5,11 @@ import './styles/global.css';
 import { App } from './App';
 
 const rootEl = document.getElementById('root')!;
+const pathname = typeof window !== 'undefined' ? window.location.pathname : '/';
+
 const app = (
   <StrictMode>
-    <App />
+    <App pathname={pathname} />
   </StrictMode>
 );
 

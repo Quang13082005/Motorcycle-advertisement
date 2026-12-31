@@ -1,0 +1,258 @@
+import { VEHICLE_MODELS, VEHICLE_PHOTOS, type VehicleModel, type VehiclePhoto } from './vehicles';
+
+export interface GuideSectionBlock {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface GuideArticle {
+  slug: string;
+  path: string;
+  shortTitle: string;
+  eyebrow: string;
+  title: string;
+  metaDescription: string;
+  h1: string;
+  lead: string;
+  readingTime: string;
+  routeSummary: string;
+  recommendedModelIds: string[];
+  coverPhotoId: string;
+  publishedDate: string;
+  modifiedDate: string;
+  sections: GuideSectionBlock[];
+  checklistTitle: string;
+  checklistItems: string[];
+}
+
+export const GUIDE_ARTICLES: GuideArticle[] = [
+  {
+    slug: 'deo-hai-van',
+    path: '/cam-nang/deo-hai-van/',
+    shortTitle: 'Đi Đèo Hải Vân – Lăng Cô',
+    eyebrow: 'Cẩm nang cung đường đèo',
+    title: 'Kinh Nghiệm Thuê Xe Máy Đi Đèo Hải Vân Từ Liên Chiểu, Đà Nẵng | Tấn Đạt',
+    metaDescription:
+      'Hướng dẫn chọn xe máy đi Đèo Hải Vân – Lăng Cô từ 199-201 Tôn Đức Thắng, Liên Chiểu, Đà Nẵng (đối diện Bến xe Trung tâm). Gợi ý Yamaha Sirius (100.000–120.000đ/ngày), Exciter, Air Blade và lưu ý đổ đèo an toàn.',
+    h1: 'Kinh nghiệm thuê xe máy đi Đèo Hải Vân – Lăng Cô từ Liên Chiểu, Đà Nẵng',
+    lead: 'Xuất phát từ 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu (ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng), bạn đi thẳng trục Tôn Đức Thắng – Nguyễn Lương Bằng là hướng lên chân Đèo Hải Vân. Bài viết tổng hợp cách chọn xe phù hợp và các lưu ý kiểm tra xe thực tế trước khi chạy đèo.',
+    readingTime: '4 phút đọc',
+    routeSummary: 'Bến xe Trung tâm (Liên Chiểu) → Nguyễn Lương Bằng → Đèo Hải Vân → Hải Vân Quan → Lăng Cô',
+    recommendedModelIds: ['yamaha-sirius', 'yamaha-exciter', 'honda-air-blade'],
+    coverPhotoId: 'xe-16',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. Lợi thế xuất phát từ Liên Chiểu khi đi Đèo Hải Vân',
+        paragraphs: [
+          'Cửa hàng Cho Thuê Xe Máy Tấn Đạt nằm tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu (đối diện cổng chính Bến xe Trung tâm Đà Nẵng). Đây là cửa ngõ phía Tây Bắc thành phố, thuận tiện cho khách vừa xuống xe khách hoặc lưu trú khu vực Hòa Minh – Hòa Khánh di chuyển thẳng hướng Nguyễn Lương Bằng lên chân Đèo Hải Vân.',
+          'Cửa hàng mở cửa từ 05:00 đến 20:30 hằng ngày (Thứ 2 – Chủ Nhật), phù hợp cả với du khách muốn nhận xe từ sáng sớm để đón bình minh trên đèo và quay về làm thủ tục trả xe trong ngày theo thỏa thuận hợp đồng.',
+        ],
+      },
+      {
+        heading: '2. Nên thuê dòng xe nào tại Tấn Đạt để leo và đổ Đèo Hải Vân?',
+        paragraphs: [
+          'Đèo Hải Vân có nhiều khúc cua tay áo liên tiếp và độ dốc thay đổi liên tục. Khi chọn xe trong danh mục 6 dòng xe của Tấn Đạt, bạn nên ưu tiên xe số hoặc xe côn tay để chủ động trả số hãm tốc khi xuống đèo, hạn chế tình trạng rà phanh liên tục gây nóng phanh.',
+        ],
+        bullets: [
+          'Yamaha Sirius (xe số, 100.000–120.000đ/ngày, 8 xe có ảnh thực tế): Trọng lượng nhẹ, nước đề bốc, dễ vào số thấp (số 2 hoặc số 3) để ghìm máy khi đổ đèo; phù hợp cả đi một mình hoặc theo nhóm bạn.',
+          'Yamaha Exciter (xe côn tay 150, 150.000đ/ngày, ảnh #12): Lực kéo tốt, lốp bản lớn bám đường ổn định khi vào cua, dành cho người đã có kinh nghiệm điều khiển xe côn tay.',
+          'Honda Air Blade (xe tay ga, 150.000–180.000đ/ngày, 5 xe): Nếu đi 2 người quen dùng xe ga và cần cốp chứa đồ rộng, Air Blade có khung sườn đầm chắc hơn xe ga cỡ nhỏ; cần lưu ý bóp nhả phanh đúng kỹ thuật và không thả trôi xe khi xuống dốc.',
+        ],
+      },
+      {
+        heading: '3. Lưu ý an toàn và quy trình nhận xe tại 199-201 Tôn Đức Thắng',
+        paragraphs: [
+          'Trước khi khởi hành lên đèo, bạn nên kiểm tra kỹ hệ thống phanh trước/sau, độ căng lốp, đèn pha/cos, xi-nhan, còi và gương chiếu hậu cùng cửa hàng ngay khi làm hợp đồng. Trên tuyến đèo ít trạm xăng, hãy chủ động đổ đầy bình xăng ở khu vực chân đèo trước khi bắt đầu leo dốc.',
+          'Thủ tục tại Tấn Đạt yêu cầu Căn cước công dân (CCCD) và Bằng lái xe hợp lệ, làm hợp đồng trực tiếp tại 199-201 Tôn Đức Thắng. Khi để lại 2 CCCD bạn được miễn đặt cọc tiền; nếu để 1 CCCD mức cọc là 1.000.000đ (xe số/côn tay) hoặc 2.000.000đ (xe tay ga), và được cấp mũ bảo hiểm miễn phí kèm theo.',
+        ],
+      },
+    ],
+    checklistTitle: 'Checklist trước khi xuất phát Đèo Hải Vân',
+    checklistItems: [
+      'Gọi hoặc nhắn Zalo 0931 981 789 trước để kiểm tra xe Sirius, Exciter hoặc Air Blade còn sẵn.',
+      'Mang theo CCCD + Bằng lái xe hợp lệ (chuẩn bị 2 CCCD nếu muốn miễn cọc tiền).',
+      'Kiểm tra phanh trước/sau, lốp, đèn và nhận mũ bảo hiểm tại 199-201 Tôn Đức Thắng.',
+      'Đổ đầy bình xăng ở khu vực Liên Chiểu trước khi lên đèo và trả số thấp khi xuống dốc.',
+    ],
+  },
+  {
+    slug: 'ba-na-son-tra',
+    path: '/cam-nang/ba-na-son-tra/',
+    shortTitle: 'Đi Bà Nà Hills & Sơn Trà',
+    eyebrow: 'Hướng dẫn chọn xe theo địa hình',
+    title: 'Thuê Xe Máy Đi Bà Nà Hills & Bán Đảo Sơn Trà Chọn Xe Nào? | Tấn Đạt',
+    metaDescription:
+      'So sánh địa hình tuyến Bà Nà Hills (đường trường Hoàng Văn Thái) và Bán đảo Sơn Trà (dốc đứng). Gợi ý thuê Honda Air Blade, Yamaha Sirius, Exciter hoặc Vision tại Cho Thuê Xe Máy Tấn Đạt Đà Nẵng.',
+    h1: 'Hướng dẫn thuê xe máy đi Bà Nà Hills và Bán đảo Sơn Trà',
+    lead: 'Bà Nà Hills và Bán đảo Sơn Trà là hai điểm đến hút khách nhất tại Đà Nẵng nhưng tính chất đường đi hoàn toàn khác nhau. Chọn đúng dòng xe ngay từ đầu tại 199-201 Tôn Đức Thắng giúp hành trình êm ái, đủ lực leo dốc và đủ chỗ cất đồ cá nhân.',
+    readingTime: '4 phút đọc',
+    routeSummary: 'Liên Chiểu → Hoàng Văn Thái → Bà Nà Hills | Cầu Thuận Phước / Võ Nguyên Giáp → Chùa Linh Úng – Sơn Trà',
+    recommendedModelIds: ['honda-air-blade', 'yamaha-sirius', 'yamaha-exciter', 'honda-vision'],
+    coverPhotoId: 'xe-02',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. Tuyến Bà Nà Hills: Thuận tiện đi thẳng từ trục Tôn Đức Thắng – Hoàng Văn Thái',
+        paragraphs: [
+          'Từ cửa hàng Cho Thuê Xe Máy Tấn Đạt tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, du khách rẽ sang trục Hoàng Văn Thái (tuyến Bà Nà – Suối Mơ) để chạy thẳng lên khu du lịch Bà Nà Hills. Đoạn đường này mặt đường rộng, tương đối phẳng và thoáng, phù hợp với hầu hết xe tay ga lẫn xe số.',
+          'Vì thời tiết trên đỉnh Bà Nà thường se lạnh hơn trung tâm thành phố, nhiều cặp đôi hoặc nhóm bạn mang theo áo khoác, nước uống và đồ cá nhân. Honda Air Blade (150.000–180.000đ/ngày) hoặc Honda Lead (150.000đ/ngày, cốp rộng ~37 lít) rất tiện để cất gọn hành lý trong cốp trước khi gửi xe ở bãi.',
+        ],
+      },
+      {
+        heading: '2. Tuyến Bán đảo Sơn Trà: Lưu ý độ dốc lớn sau đoạn Chùa Linh Úng',
+        paragraphs: [
+          'Nếu chỉ tham quan trục đường ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt, đường khá đẹp và dễ đi đối với cả Honda Vision (130.000–150.000đ/ngày) hay Yamaha Janus (150.000đ/ngày).',
+          'Tuy nhiên, nếu bạn chạy sâu lên các điểm cao trên Bán đảo Sơn Trà như khu vực Đỉnh Bàn Cờ hoặc Cây Đa ngàn năm, nhiều đoạn có độ dốc lớn và cua gắt. Lúc này bạn nên ưu tiên xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để leo dốc khỏe và xuống dốc an toàn hơn.',
+        ],
+      },
+      {
+        heading: '3. Chủ động khung giờ nhận và trả xe trong ngày (05:00–20:30)',
+        paragraphs: [
+          'Cả hai hành trình Bà Nà Hills và Sơn Trà thường kéo dài từ sáng tới chiều muộn. Tấn Đạt mở cửa từ 05:00 đến 20:30 hằng ngày, giúp bạn nhận xe sớm và trả xe vào buổi tối trong khung giờ hoạt động của cửa hàng.',
+          'Trước khi tới 199-201 Tôn Đức Thắng làm hợp đồng, hãy gọi hoặc nhắn Zalo 0931 981 789 kèm tên dòng xe hoặc mã ảnh thực tế trên website để kiểm tra xe còn sẵn và thống nhất thời gian thuê theo ngày.',
+        ],
+      },
+    ],
+    checklistTitle: 'Gợi ý nhanh theo tuyến điểm',
+    checklistItems: [
+      'Đi Bà Nà Hills 2 người cần đầm chắc & cốp chứa áo khoác: ưu tiên Honda Air Blade (150.000–180.000đ/ngày).',
+      'Đi Sơn Trà lên điểm dốc cao: chọn Yamaha Sirius (100.000–120.000đ/ngày) hoặc Yamaha Exciter (150.000đ/ngày).',
+      'Chỉ dạo biển Hoàng Sa – Chùa Linh Úng: Honda Vision (130.000–150.000đ/ngày) chạy nhẹ, êm và tiết kiệm.',
+      'Thống nhất khung giờ trả xe (trước 20:30) ngay khi ký hợp đồng tại 199-201 Tôn Đức Thắng.',
+    ],
+  },
+  {
+    slug: 'my-khe-hoi-an',
+    path: '/cam-nang/my-khe-hoi-an/',
+    shortTitle: 'Biển Mỹ Khê – Ngũ Hành Sơn – Hội An',
+    eyebrow: 'Lộ trình đường bằng & dạo phố',
+    title: 'Thuê Xe Máy Dạo Biển Mỹ Khê, Ngũ Hành Sơn & Phố Cổ Hội An | Tấn Đạt',
+    metaDescription:
+      'Gợi ý thuê xe tay ga nhẹ, cốp rộng (Honda Vision, Honda Lead, Yamaha Janus) đi nội thành Đà Nẵng, Cầu Rồng, biển Mỹ Khê, Ngũ Hành Sơn và Phố cổ Hội An tại Cho Thuê Xe Máy Tấn Đạt (100.000–180.000đ/ngày).',
+    h1: 'Lộ trình xe máy nội thành Đà Nẵng – Biển Mỹ Khê – Ngũ Hành Sơn – Hội An',
+    lead: 'Với các điểm tham quan nội thành và cung đường ven biển Trường Sa – Võ Nguyên Giáp chạy thẳng vào Hội An, địa hình hoàn toàn bằng phẳng. Đây là cung đường lý tưởng cho các dòng xe tay ga êm ái, dễ điều khiển và có cốp tiện dụng.',
+    readingTime: '3 phút đọc',
+    routeSummary: 'Cầu Rồng – Chợ Hàn → Biển Mỹ Khê → Danh thắng Ngũ Hành Sơn → Phố cổ Hội An',
+    recommendedModelIds: ['honda-vision', 'honda-lead', 'yamaha-janus'],
+    coverPhotoId: 'xe-10',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. Ba mẫu xe tay ga phù hợp nhất cho cung đường biển và phố cổ',
+        paragraphs: [
+          'Không cần leo đèo dốc gắt như Hải Vân hay Đỉnh Bàn Cờ, tuyến nội thành Đà Nẵng – Biển Mỹ Khê – Ngũ Hành Sơn – Hội An ưu tiên sự nhẹ nhàng, tư thế ngồi thoải mái và khoang chứa đồ tiện cất mũ bảo hiểm, túi xách hoặc đồ đi biển.',
+        ],
+        bullets: [
+          'Honda Vision (130.000–150.000đ/ngày, 3 xe): Nhỏ gọn, chiều cao yên thân thiện, dễ luồn lách dạo phố ăn vặt và dừng đỗ quanh Cầu Rồng, chợ Cồn, chợ Hàn.',
+          'Honda Lead (150.000đ/ngày, ảnh #08): Nổi bật với cốp dưới yên rất rộng (khoảng 37 lít) và sàn để chân phẳng, cực kỳ hợp cho khách mang nhiều đồ cá nhân hoặc đi 2 người từ sáng đến tối.',
+          'Yamaha Janus (150.000đ/ngày, ảnh #13): Động cơ Blue Core 125cc nhẹ nhàng, kiểu dáng thanh lịch, dễ dắt xe khi gửi xe ở khu vực phố cổ Hội An hoặc bãi biển.',
+        ],
+      },
+      {
+        heading: '2. Gợi ý sắp xếp lịch trình tham quan trong ngày bằng xe máy',
+        paragraphs: [
+          'Bạn có thể nhận xe từ sáng tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu (giờ mở cửa từ 05:00), di chuyển vào trung tâm ăn sáng mì Quảng, buổi trưa – đầu giờ chiều ghé danh thắng Ngũ Hành Sơn, rồi chạy tiếp dọc tuyến đường biển xuống Hội An dạo phố buổi chiều.',
+          'Nếu thuê xe nhiều ngày để thoải mái dạo Hội An buổi tối và quay lại Đà Nẵng hôm sau, bạn chỉ cần trao đổi rõ số ngày thuê và khung giờ dự kiến khi gọi 0931 981 789 và làm hợp đồng trực tiếp tại cửa hàng.',
+        ],
+      },
+      {
+        heading: '3. Lưu ý giữ xe và tuân thủ giao thông khu vực trung tâm',
+        paragraphs: [
+          'Khu vực trung tâm Đà Nẵng có một số tuyến phố một chiều quanh khu vực ven sông Hàn và các điểm cấm dừng đỗ, hãy chú ý quan sát biển báo khi di chuyển. Khi gửi xe tại bãi biển Mỹ Khê, Ngũ Hành Sơn hoặc quanh Phố cổ Hội An, nhớ khóa cổ cẩn thận và bảo quản mũ bảo hiểm được cấp kèm theo đúng quy định hợp đồng.',
+        ],
+      },
+    ],
+    checklistTitle: 'Lưu ý nhanh cho tuyến Mỹ Khê – Hội An',
+    checklistItems: [
+      'Chọn Honda Lead (#08, 150.000đ/ngày) nếu mang theo nhiều đồ hoặc cần cốp rộng.',
+      'Chọn Honda Vision (130.000–150.000đ/ngày) hoặc Yamaha Janus (#13, 150.000đ/ngày) nếu thích xe ga gọn nhẹ.',
+      'Khóa xe cẩn thận tại các bãi gửi xe và giữ số hotline 0931 981 789 phòng trường hợp cần hỗ trợ kỹ thuật.',
+    ],
+  },
+  {
+    slug: 'chon-xe-thu-tuc',
+    path: '/cam-nang/chon-xe-thu-tuc/',
+    shortTitle: 'Chọn 6 dòng xe & thủ tục 2 CCCD',
+    eyebrow: 'Bảng giá & thủ tục xác nhận',
+    title: 'Bảng Giá 6 Dòng Xe & Thủ Tục Thuê Xe Không Cần Cọc Tiền (2 CCCD) | Tấn Đạt',
+    metaDescription:
+      'Tổng hợp đầy đủ 6 dòng xe cho thuê (100.000–180.000đ/ngày), quy định để 2 CCCD miễn cọc tiền và hướng dẫn khách từ Bến xe Trung tâm, Hòa Khánh, Sân bay, Ga Đà Nẵng đến 199-201 Tôn Đức Thắng.',
+    h1: 'Cách chọn 6 dòng xe máy & thủ tục thuê xe 2 CCCD miễn cọc tiền tại Đà Nẵng',
+    lead: 'Mọi thông tin về giá thuê theo ngày, quy định đặt cọc và cách nhận xe tại Cho Thuê Xe Máy Tấn Đạt đều được công khai minh bạch để khách chủ động chuẩn bị trước khi tới 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu.',
+    readingTime: '4 phút đọc',
+    routeSummary: 'Đón khách từ Bến xe Trung tâm (đối diện), Hòa Khánh – Liên Chiểu, Sân bay & Ga Đà Nẵng',
+    recommendedModelIds: ['yamaha-sirius', 'honda-vision', 'honda-air-blade', 'honda-lead', 'yamaha-janus', 'yamaha-exciter'],
+    coverPhotoId: 'xe-08',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. So sánh nhanh 6 dòng xe chính thức có ảnh thực tế tại cửa hàng',
+        paragraphs: [
+          'Website chính thức hiển thị ảnh chụp thực tế của 19 xe thuộc 6 dòng xe Honda & Yamaha (cùng ảnh #07 Honda Blade 110 để khách liên hệ xác nhận nếu quan tâm). Mức giá thuê niêm yết theo đơn vị VNĐ/ngày từ 100.000đ đến 180.000đ/ngày:',
+        ],
+        bullets: [
+          'Yamaha Sirius (8 xe, Xe số): 100.000–120.000đ/ngày — phù hợp đi đèo Hải Vân, Sơn Trà, nhóm bạn.',
+          'Honda Vision (3 xe, Xe tay ga): 130.000–150.000đ/ngày — gọn nhẹ, êm ái đi phố, Mỹ Khê, Hội An.',
+          'Honda Air Blade (5 xe, Xe tay ga): 150.000–180.000đ/ngày — đầm chắc đi 2 người, Bà Nà Hills, Sơn Trà.',
+          'Honda Lead (1 xe #08, Xe tay ga): 150.000đ/ngày — cốp rộng ~37 lít, sàn để chân phẳng.',
+          'Yamaha Janus (1 xe #13, Xe tay ga): 150.000đ/ngày — nhẹ nhàng, động cơ Blue Core 125cc.',
+          'Yamaha Exciter (1 xe #12, Xe côn tay): 150.000đ/ngày — côn tay thể thao cho người quen chạy xe côn đi đường đèo.',
+        ],
+      },
+      {
+        heading: '2. Thủ tục thuê xe máy và quy định đặt cọc bằng 2 CCCD hoặc 1 CCCD',
+        paragraphs: [
+          'Khách hàng thuê xe tại Tấn Đạt cần có đủ Căn cước công dân (CCCD) và Bằng lái xe hợp lệ, sau đó đến trực tiếp 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng) để kiểm tra xe và ký hợp đồng.',
+        ],
+        bullets: [
+          'Để lại 2 CCCD: Không cần đặt cọc tiền (0đ).',
+          'Để lại 1 CCCD đối với xe số hoặc xe côn tay: Đặt cọc 1.000.000đ.',
+          'Để lại 1 CCCD đối với xe tay ga: Đặt cọc 2.000.000đ.',
+          'Trang bị kèm theo: Cấp mũ bảo hiểm miễn phí khi thuê xe; hỗ trợ xử lý sự cố qua hotline 0931 981 789 theo hợp đồng.',
+        ],
+      },
+      {
+        heading: '3. Hướng dẫn di chuyển từ Bến xe, Hòa Khánh, Sân bay và Ga Đà Nẵng',
+        paragraphs: [
+          'Nếu bạn đi xe khách đến Bến xe Trung tâm Đà Nẵng, chỉ cần đi bộ băng qua đường là tới ngay số 199-201 Tôn Đức Thắng đối diện cổng chính bến xe — không mất thời gian chờ đợi.',
+          'Nếu bạn ở khu vực Hòa Minh – Hòa Khánh (Liên Chiểu, dọc trục Tôn Đức Thắng gần ĐH Bách Khoa / ĐH Sư Phạm) hoặc di chuyển từ Sân bay Đà Nẵng, Ga Đà Nẵng tới, vui lòng gọi hoặc nhắn Zalo 0931 981 789 trong khung giờ 05:00–20:30 để kiểm tra mẫu xe còn sẵn trước khi qua cửa hàng làm hợp đồng nhận xe.',
+        ],
+      },
+    ],
+    checklistTitle: 'Tóm tắt nhanh trước khi ghé cửa hàng',
+    checklistItems: [
+      'Địa chỉ duy nhất: 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (mã bưu chính 550000).',
+      'Giờ mở cửa hằng ngày: 05:00–20:30 (Thứ 2 – Chủ Nhật).',
+      'Hotline & Zalo chính thức: 0931 981 789 — luôn xác nhận xe còn sẵn trước khi tới.',
+    ],
+  },
+];
+
+const GUIDE_MAP = new Map(GUIDE_ARTICLES.map((g) => [normalizePath(g.path), g]));
+const PHOTO_MAP = new Map(VEHICLE_PHOTOS.map((p) => [p.id, p]));
+const MODEL_MAP = new Map(VEHICLE_MODELS.map((m) => [m.id, m]));
+
+export function normalizePath(pathname: string): string {
+  const clean = pathname.split('?')[0].split('#')[0].replace(/\/+$/, '');
+  return clean === '' || clean === '/index.html' ? '/' : clean;
+}
+
+export function getGuideByPathname(pathname: string): GuideArticle | undefined {
+  return GUIDE_MAP.get(normalizePath(pathname));
+}
+
+export function getGuideCoverPhoto(guide: GuideArticle): VehiclePhoto {
+  return PHOTO_MAP.get(guide.coverPhotoId) ?? VEHICLE_PHOTOS[0];
+}
+
+export function getGuideRecommendedModels(guide: GuideArticle): VehicleModel[] {
+  return guide.recommendedModelIds
+    .map((id) => MODEL_MAP.get(id))
+    .filter((m): m is VehicleModel => Boolean(m));
+}

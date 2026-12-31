@@ -24,6 +24,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Xe cho thuê', href: '#xe-cho-thue' },
   { label: 'Giới thiệu', href: '#gioi-thieu' },
   { label: 'Quy định', href: '#quy-dinh' },
+  { label: 'Cẩm nang', href: '#cam-nang-cung-duong' },
   { label: 'Liên hệ', href: '#lien-he' },
 ];
 

@@ -24,4 +24,40 @@
       <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-12.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/deo-hai-van/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-16.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/ba-na-son-tra/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-02.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/my-khe-hoi-an/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-10.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/chon-xe-thu-tuc/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-08.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
