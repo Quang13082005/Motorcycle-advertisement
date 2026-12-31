@@ -27,7 +27,13 @@ interface GuideDetailPageProps {
 export function GuideDetailPage({ guide }: GuideDetailPageProps) {
   const cover = getGuideCoverPhoto(guide);
   const recommendedModels = getGuideRecommendedModels(guide);
-  const otherGuides = GUIDE_ARTICLES.filter((g) => g.slug !== guide.slug);
+  const relatedGuides = GUIDE_ARTICLES.filter((g) => g.slug !== guide.slug).slice(0, 3);
+  const hubLinks = guide.hubLinks ?? [
+    { label: 'Trang chủ Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng)', href: '/' },
+    { label: 'Xem bảng giá 6 dòng xe & 19 ảnh thực tế', href: '/#xe-cho-thue' },
+    { label: 'Quy định thuê xe & chính sách 2 CCCD miễn cọc', href: '/#quy-dinh' },
+    { label: 'Bảng giá & hướng dẫn đón khách Bến xe / Sân bay / Ga', href: '/cam-nang/chon-xe-thu-tuc/' },
+  ];
 
   return (
     <div id="top" className="td-guide-page">
@@ -144,6 +150,20 @@ export function GuideDetailPage({ guide }: GuideDetailPageProps) {
                 ))}
               </ul>
             </div>
+
+            <nav className="td-guide-hub-links" aria-label="Liên kết hữu ích về thuê xe máy Tấn Đạt">
+              <h2>Xem nhanh thông tin thuê xe máy tại Tấn Đạt</h2>
+              <ul>
+                {hubLinks.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href}>
+                      <ArrowRight size={15} aria-hidden="true" />
+                      <span>{link.label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </article>
 
           <aside className="td-guide-sidebar" aria-label="Thông tin xe & liên hệ nhanh">
@@ -223,7 +243,7 @@ export function GuideDetailPage({ guide }: GuideDetailPageProps) {
           </div>
 
           <div className="td-guide-related__grid">
-            {otherGuides.map((item) => (
+            {relatedGuides.map((item) => (
               <a key={item.slug} href={item.path} className="td-guide-related__card">
                 <span className="td-guide-related__eyebrow">{item.eyebrow}</span>
                 <h3>{item.h1}</h3>

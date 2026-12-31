@@ -23,8 +23,8 @@ export function GuidesSection() {
           headingId="td-guides-title"
           theme="dark"
           eyebrow="Cẩm nang du lịch bằng xe máy"
-          title="Hướng dẫn chọn xe & cung đường Đà Nẵng"
-          description="Chia sẻ kinh nghiệm thực tế khi xuất phát từ 199-201 Tôn Đức Thắng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng) đi Đèo Hải Vân, Bà Nà Hills, Bán đảo Sơn Trà, Biển Mỹ Khê và Phố cổ Hội An."
+          title="Hướng dẫn chọn xe, cung đường, ăn uống & lưu trú Đà Nẵng"
+          description="Chia sẻ kinh nghiệm thực tế khi xuất phát từ 199-201 Tôn Đức Thắng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng) đi Đèo Hải Vân, Bà Nà Hills, Bán đảo Sơn Trà, Biển Mỹ Khê, Hội An cùng lộ trình ăn uống và chọn khu vực nghỉ ngơi."
         />
 
         <div className="td-guides-grid">

@@ -6,6 +6,11 @@ export interface GuideSectionBlock {
   bullets?: string[];
 }
 
+export interface GuideInternalLink {
+  label: string;
+  href: string;
+}
+
 export interface GuideArticle {
   slug: string;
   path: string;
@@ -24,6 +29,7 @@ export interface GuideArticle {
   sections: GuideSectionBlock[];
   checklistTitle: string;
   checklistItems: string[];
+  hubLinks?: GuideInternalLink[];
 }
 
 export const GUIDE_ARTICLES: GuideArticle[] = [
@@ -230,6 +236,116 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       'Địa chỉ duy nhất: 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (mã bưu chính 550000).',
       'Giờ mở cửa hằng ngày: 05:00–20:30 (Thứ 2 – Chủ Nhật).',
       'Hotline & Zalo chính thức: 0931 981 789 — luôn xác nhận xe còn sẵn trước khi tới.',
+    ],
+  },
+  {
+    slug: 'an-uong-da-nang',
+    path: '/cam-nang/an-uong-da-nang/',
+    shortTitle: 'Ăn uống Đà Nẵng bằng xe máy',
+    eyebrow: 'Ẩm thực & di chuyển bằng xe máy',
+    title: 'Ăn Uống Ở Đâu Tại Đà Nẵng? Lộ Trình Food Tour Bằng Xe Máy Từ Liên Chiểu | Tấn Đạt',
+    metaDescription:
+      'Gợi ý các khu ăn uống đặc sản Đà Nẵng thuận tiện chạy xe máy từ Chợ Hòa Khánh (Liên Chiểu), Chợ Cồn – Chợ Hàn (Hải Châu) đến hải sản biển Mỹ Khê. Chọn xe cốp rộng tại Cho Thuê Xe Máy Tấn Đạt.',
+    h1: 'Ăn uống ở đâu tại Đà Nẵng? Lộ trình chạy xe máy qua 3 khu ẩm thực nổi bật',
+    lead: 'Các quán đặc sản tại Đà Nẵng nằm rải rác từ khu sinh viên Hòa Khánh (Liên Chiểu), lõi trung tâm Chợ Cồn – Chợ Hàn (Hải Châu) đến tuyến hải sản ven biển Mỹ Khê. Chủ động một chiếc xe máy gọn nhẹ hoặc cốp rộng giúp bạn ghép nhiều điểm ăn sáng – ăn trưa – ăn đêm trong một ngày.',
+    readingTime: '4 phút đọc',
+    routeSummary: 'Hòa Khánh (Liên Chiểu) → Chợ Cồn / Chợ Hàn (Hải Châu) → Biển Mỹ Khê (Sơn Trà)',
+    recommendedModelIds: ['honda-lead', 'honda-vision', 'yamaha-janus'],
+    coverPhotoId: 'xe-13',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. Khu Hòa Khánh – Liên Chiểu: Tiện ghé ngay gần 199-201 Tôn Đức Thắng',
+        paragraphs: [
+          'Nếu bạn vừa nhận xe sớm tại Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu — đối diện cổng chính Bến xe Trung tâm Đà Nẵng), khu vực Hòa Khánh quanh trục Tôn Đức Thắng, ĐH Bách Khoa và Ngô Văn Sở có rất nhiều món ăn sáng và ăn vặt bình dân.',
+          'Buổi chiều tối, khu Chợ Hòa Khánh và Chợ đêm Hòa Khánh tập trung đa dạng bún mắm nêm, bánh căn, ốc hút, lẩu nướng giá hợp lý. Khách thuê Yamaha Sirius (100.000–120.000đ/ngày) hoặc Honda Vision (130.000–150.000đ/ngày) rất dễ dừng đỗ dọc các tuyến phố nhỏ.',
+        ],
+      },
+      {
+        heading: '2. Khu trung tâm Hải Châu (Chợ Cồn – Chợ Hàn): Thiên đường đặc sản miền Trung',
+        paragraphs: [
+          'Chạy xe máy từ Liên Chiểu theo trục Điện Biên Phủ vào trung tâm Hải Châu chỉ mất khoảng 10–15 phút. Khu ẩm thực bên trong Chợ Cồn cùng các tuyến Hùng Vương, Ông Ích Khiêm, Phan Châu Trinh và Chợ Hàn quy tụ đầy đủ mì Quảng, bánh tráng cuốn thịt heo, bánh xèo – nem lụi, bún chả cá và các món chè.',
+          'Với du khách muốn mua thêm quà đặc sản như chả bò, tré hay mực khô mang về khách sạn, Honda Lead (150.000đ/ngày, cốp rộng ~37 lít) hoặc Honda Air Blade (150.000–180.000đ/ngày) giúp cất gọn đồ mua sắm và mũ bảo hiểm mà không phải treo lỉnh kỉnh ở tay lái.',
+        ],
+      },
+      {
+        heading: '3. Khu Biển Mỹ Khê – Sơn Trà: Hải sản tươi sống và dạo mát ven biển',
+        paragraphs: [
+          'Buổi chiều tối, bạn chạy xe qua Cầu Rồng hoặc Cầu Sông Hàn ra tuyến Võ Nguyên Giáp – Hoàng Sa ven biển Mỹ Khê. Khu vực này tập trung dày đặc hàng quán hải sản tươi sống và khu phố du lịch An Thượng nhiều quán cà phê, quán ăn mở muộn.',
+          'Lưu ý khu trung tâm Hải Châu có nhiều đoạn đường một chiều và khu vực chợ đông xe giờ cao điểm; hãy gửi xe đúng nơi quy định, khóa cổ cẩn thận và kết hợp tham khảo lộ trình biển Mỹ Khê – Ngũ Hành Sơn – Hội An nếu đi trọn ngày.',
+        ],
+      },
+    ],
+    checklistTitle: 'Kinh nghiệm chọn xe đi food tour Đà Nẵng',
+    checklistItems: [
+      'Đi 2 người và hay mua đặc sản mang về: ưu tiên Honda Lead (#08, cốp ~37 lít) hoặc Honda Air Blade.',
+      'Đi dạo phố ăn vặt nhiều điểm gần nhau: Honda Vision hoặc Yamaha Janus (#13) nhẹ, dễ xoay trở và dắt xe.',
+      'Gọi hoặc nhắn Zalo 0931 981 789 kiểm tra xe sẵn có trước khi ghé 199-201 Tôn Đức Thắng làm hợp đồng.',
+    ],
+    hubLinks: [
+      { label: 'Thuê xe máy tại Đà Nẵng – Cho Thuê Xe Máy Tấn Đạt (Trang chủ)', href: '/' },
+      { label: 'Xem bảng giá 6 dòng xe & 19 ảnh thực tế tại cửa hàng', href: '/#xe-cho-thue' },
+      { label: 'Lộ trình Biển Mỹ Khê – Ngũ Hành Sơn – Hội An', href: '/cam-nang/my-khe-hoi-an/' },
+      { label: 'Thủ tục 2 CCCD không cần đặt cọc tiền', href: '/cam-nang/chon-xe-thu-tuc/' },
+    ],
+  },
+  {
+    slug: 'luu-tru-da-nang',
+    path: '/cam-nang/luu-tru-da-nang/',
+    shortTitle: 'Chọn khu vực nghỉ ngơi & thuê xe',
+    eyebrow: 'Lưu trú & kết nối di chuyển',
+    title: 'Nghỉ Ở Đâu Tại Đà Nẵng? Chọn Khu Lưu Trú Thuận Tiện Thuê Xe Máy | Tấn Đạt',
+    metaDescription:
+      'So sánh 4 khu vực nghỉ ngơi tại Đà Nẵng (Mỹ Khê – An Thượng, Hải Châu – sông Hàn, Ngũ Hành Sơn, Liên Chiểu) và kinh nghiệm nhận xe máy từ 05:00 sáng với chính sách 2 CCCD miễn cọc tại Tấn Đạt.',
+    h1: 'Nghỉ ở đâu tại Đà Nẵng? Kinh nghiệm chọn khu lưu trú và thuê xe máy tiện đường',
+    lead: 'Chọn đúng khu vực đặt khách sạn hoặc homestay giúp bạn tối ưu thời gian di chuyển. Dù ở sát biển Mỹ Khê, trung tâm Hải Châu hay khu Liên Chiểu gần Bến xe Trung tâm, việc hiểu trước khoảng cách, bãi giữ xe và giờ nhận xe từ 05:00 sáng giúp chuyến đi nhẹ nhàng hơn.',
+    readingTime: '5 phút đọc',
+    routeSummary: 'Liên Chiểu (Bến xe Trung tâm) ↔ Hải Châu (Ga & Sân bay) ↔ Mỹ Khê (Sơn Trà) ↔ Ngũ Hành Sơn',
+    recommendedModelIds: ['honda-air-blade', 'honda-vision', 'yamaha-sirius'],
+    coverPhotoId: 'xe-12',
+    publishedDate: '2026-12-31',
+    modifiedDate: '2026-12-31',
+    sections: [
+      {
+        heading: '1. So sánh 4 khu vực nghỉ ngơi phổ biến theo nhu cầu di chuyển bằng xe máy',
+        paragraphs: [
+          'Đà Nẵng có hạ tầng giao thông thoáng, cầu bắc qua sông Hàn nối liền các quận nên chạy xe máy giữa các khu vực chỉ mất từ 10–25 phút. Tùy lịch trình chuyến đi, bạn có thể cân nhắc 4 khu vực lưu trú chính:',
+        ],
+        bullets: [
+          'Khu Biển Mỹ Khê – Phố An Thượng (Quận Sơn Trà): Phù hợp người thích tắm biển sáng chiều, nhiều khách sạn và homestay; tiện chạy xe máy qua Cầu Rồng ăn uống hoặc đi Bán đảo Sơn Trà, Hội An.',
+          'Khu Trung tâm Hải Châu (Ven sông Hàn, gần Ga & Sân bay): Gần Chợ Cồn, Chợ Hàn, Cầu Rồng, cách Sân bay Đà Nẵng chỉ khoảng 5–10 phút; thuận tiện cho khách thích ăn uống nội đô và tối ưu chi phí phòng.',
+          'Khu Ngũ Hành Sơn (Dọc biển Non Nước – Trường Sa): Phù hợp gia đình, cặp đôi muốn nghỉ dưỡng resort yên tĩnh và chạy xe máy tham quan Danh thắng Ngũ Hành Sơn hoặc sang Phố cổ Hội An.',
+          'Khu Liên Chiểu – Hòa Minh (Gần Bến xe Trung tâm & biển Nguyễn Tất Thành): Phù hợp khách đi xe khách tới bến, người thích không gian thoáng hoặc xuất phát sớm đi Đèo Hải Vân – Bà Nà Hills vì nằm ngay cạnh 199-201 Tôn Đức Thắng.',
+        ],
+      },
+      {
+        heading: '2. Mẹo xử lý giờ check-in khách sạn (14:00) và giờ mở cửa nhận xe (05:00)',
+        paragraphs: [
+          'Nhiều chuyến xe khách đường dài đến Bến xe Trung tâm Đà Nẵng vào sáng sớm (05:00–07:00), trong khi đa số khách sạn quy định giờ nhận phòng từ 14:00 chiều. Với giờ mở cửa 05:00–20:30 hằng ngày tại 199-201 Tôn Đức Thắng (đối diện cổng chính bến xe), bạn có thể sang cửa hàng làm hợp đồng nhận xe ngay từ sáng sớm.',
+          'Sau khi có xe máy, bạn chủ động chạy về khách sạn gửi hành lý ở quầy lễ tân rồi đi ăn sáng, cà phê hoặc tham quan trước khi quay lại nhận phòng — không mất công chờ đợi hay tốn nhiều chặng taxi trung chuyển.',
+        ],
+      },
+      {
+        heading: '3. Lưu ý giữ giấy tờ CCCD và chỗ đậu xe máy tại nơi lưu trú',
+        paragraphs: [
+          'Khi đặt phòng khách sạn hoặc homestay, bạn nên kiểm tra trước xem chỗ ở có bãi giữ xe máy qua đêm (hoặc hầm để xe) an toàn hay không, đặc biệt với các homestay trong hẻm nhỏ khu Hải Châu hoặc An Thượng.',
+          'Về thủ tục thuê xe tại Tấn Đạt: khách cần có CCCD và Bằng lái xe hợp lệ. Nếu đi 2 người hoặc mang theo 2 CCCD để lại khi làm hợp đồng thì không cần đặt cọc tiền (0đ); trường hợp chỉ để lại 1 CCCD (do dùng CCCD còn lại cho thủ tục cá nhân khác) thì mức cọc là 1.000.000đ cho xe số/xe côn tay hoặc 2.000.000đ cho xe tay ga. Khách từ khu Hải Châu, Mỹ Khê, Sân bay hoặc Ga Đà Nẵng vui lòng gọi hoặc nhắn Zalo 0931 981 789 kiểm tra xe sẵn có trước khi qua 199-201 Tôn Đức Thắng làm hợp đồng.',
+        ],
+      },
+    ],
+    checklistTitle: 'Checklist phối hợp đặt phòng & thuê xe máy',
+    checklistItems: [
+      'Hỏi trước khách sạn/homestay về chỗ gửi xe máy qua đêm trước khi nhận xe nhiều ngày.',
+      'Chuẩn bị sẵn CCCD + Bằng lái xe hợp lệ (ưu tiên 2 CCCD để miễn đặt cọc tiền).',
+      'Khách đến Bến xe Trung tâm sáng sớm có thể nhận xe từ 05:00 tại 199-201 Tôn Đức Thắng (đối diện bến xe).',
+      'Khách ở Hải Châu, Mỹ Khê, Sân bay hoặc Ga Đà Nẵng gọi/Zalo 0931 981 789 xác nhận xe trước khi qua cửa hàng.',
+    ],
+    hubLinks: [
+      { label: 'Trang chủ Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng)', href: '/' },
+      { label: 'Xem bảng giá thuê xe 100.000–180.000đ/ngày', href: '/#xe-cho-thue' },
+      { label: 'Hướng dẫn chọn 6 dòng xe & thủ tục 2 CCCD', href: '/cam-nang/chon-xe-thu-tuc/' },
+      { label: 'Kinh nghiệm đi Bà Nà Hills & Bán đảo Sơn Trà', href: '/cam-nang/ba-na-son-tra/' },
     ],
   },
 ];

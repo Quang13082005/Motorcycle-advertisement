@@ -60,4 +60,22 @@
       <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-08.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/an-uong-da-nang/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-13.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/luu-tru-da-nang/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-12.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>

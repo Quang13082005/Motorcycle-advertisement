@@ -2811,6 +2811,39 @@ ol {
   gap: 0.6rem;
 }
 
+.td-guide-hub-links {
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border: 1px solid var(--border-light-strong);
+}
+
+.td-guide-hub-links h2 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--color-charcoal);
+  margin-bottom: 0.75rem;
+}
+
+.td-guide-hub-links ul {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.td-guide-hub-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--color-burnt-orange-deep);
+  text-decoration: none;
+}
+
+.td-guide-hub-links a:hover {
+  text-decoration: underline;
+}
+
 .td-guide-sidebar {
   display: grid;
   gap: 1.35rem;
