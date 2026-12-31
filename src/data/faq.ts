@@ -60,4 +60,10 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       'Cửa hàng Cho Thuê Xe Máy Tấn Đạt tọa lạc tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng (ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng). Du khách xuống xe tại bến xe có thể đi bộ qua đường đến thẳng cửa hàng xem xe, còn khách di chuyển từ Sân bay Đà Nẵng hoặc Ga Đà Nẵng vui lòng gọi hoặc nhắn Zalo 0931 981 789 để kiểm tra xe còn sẵn trước khi đến 199-201 Tôn Đức Thắng làm hợp đồng và nhận xe.',
   },
+  {
+    id: 'faq-lien-chieu-real-photos',
+    question: 'Có thể xem trước ảnh xe thực tế và thuê xe tại khu vực Hòa Minh, Hòa Khánh, Liên Chiểu không?',
+    answer:
+      'Trên website chính thức https://chothuexemay.quangdev.id.vn/, khách hàng có thể xem trước ảnh thực tế của 19 xe thuộc 6 dòng (Sirius, Vision, Air Blade, Lead, Janus, Exciter) cùng ảnh #07 Honda Blade 110. Cửa hàng tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu thuận tiện cho khách tại Bến xe Trung tâm Đà Nẵng cũng như khu vực Hòa Khánh, trục Tôn Đức Thắng – Hoàng Văn Thái đi Bà Nà Hills hoặc đèo Hải Vân; vui lòng gọi hoặc nhắn Zalo 0931 981 789 kèm mã ảnh để xác nhận xe còn sẵn trước khi qua làm hợp đồng.',
+  },
 ];
