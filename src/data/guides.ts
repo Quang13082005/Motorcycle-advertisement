@@ -348,6 +348,63 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       { label: 'Kinh nghiệm đi Bà Nà Hills & Bán đảo Sơn Trà', href: '/cam-nang/ba-na-son-tra/' },
     ],
   },
+  {
+    slug: 'ben-xe-ga-san-bay-da-nang',
+    path: '/cam-nang/ben-xe-ga-san-bay-da-nang/',
+    shortTitle: 'Bến xe, Ga & Sân bay Đà Nẵng',
+    eyebrow: 'Hướng dẫn điểm đón & nhận xe',
+    title: 'Thuê Xe Máy Gần Bến Xe, Ga & Sân Bay Đà Nẵng: Hướng Dẫn Nhận Xe | Tấn Đạt',
+    metaDescription:
+      'Hướng dẫn thuê xe máy khi đến Bến xe Trung tâm Đà Nẵng (ngay đối diện 199-201 Tôn Đức Thắng), Ga Đà Nẵng và Sân bay Đà Nẵng. Mở cửa 05:00–20:30, 2 CCCD miễn cọc tiền, xem trước 19 ảnh xe thực tế.',
+    h1: 'Hướng dẫn thuê xe máy từ Bến xe Trung tâm, Ga Đà Nẵng & Sân bay Đà Nẵng',
+    lead: 'Dù bạn xuống xe khách tại Bến xe Trung tâm Đà Nẵng hay di chuyển từ Ga Đà Nẵng, Sân bay Đà Nẵng, việc nắm rõ vị trí 199-201 Tôn Đức Thắng, khung giờ mở cửa 05:00–20:30 và thủ tục 2 CCCD không cần cọc giúp bạn nhận xe đúng ý và khởi hành nhanh gọn.',
+    readingTime: '4 phút đọc',
+    routeSummary: 'Bến xe Trung tâm (đối diện) / Ga Đà Nẵng / Sân bay Đà Nẵng → 199-201 Tôn Đức Thắng (Liên Chiểu)',
+    recommendedModelIds: ['honda-vision', 'yamaha-sirius', 'honda-air-blade', 'honda-lead'],
+    coverPhotoId: 'xe-10',
+    publishedDate: '2027-01-01',
+    modifiedDate: '2027-01-01',
+    sections: [
+      {
+        heading: '1. Khách xuống Bến xe Trung tâm Đà Nẵng: Đi bộ qua đường nhận xe từ 05:00 sáng',
+        paragraphs: [
+          'Cửa hàng Cho Thuê Xe Máy Tấn Đạt tọa lạc tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu — ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng. Khác với các dịch vụ ở xa cần đặt trước và chờ người chạy xe ra bến, bạn chỉ cần đi bộ băng qua đường là có thể xem trực tiếp dàn xe thực tế tại cửa hàng.',
+          'Đặc biệt với các chuyến xe khách đường dài cập bến lúc 05:00–06:00 sáng, cửa hàng đã mở cửa (khung giờ 05:00–20:30 hằng ngày, Thứ 2 – Chủ Nhật) để bạn làm hợp đồng nhận xe ngay, chủ động đi ăn sáng hoặc gửi hành lý về khách sạn trước giờ check-in.',
+        ],
+      },
+      {
+        heading: '2. Khách đến từ Ga Đà Nẵng hoặc Sân bay Đà Nẵng: Chủ động kiểm tra xe trước khi qua',
+        paragraphs: [
+          'Hiện tại Tấn Đạt làm hợp đồng và bàn giao xe trực tiếp tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu để khách kiểm tra ngoại quan xe, thử phanh/đèn/lốp cùng cửa hàng và nhận mũ bảo hiểm kèm theo minh bạch nhất.',
+          'Nếu bạn di chuyển từ Ga Đà Nẵng hoặc Sân bay Đà Nẵng (hoặc đang lưu trú quanh Hòa Khánh, Hải Châu, Mỹ Khê), hãy gọi hotline hoặc nhắn Zalo 0931 981 789 kèm dòng xe hoặc mã ảnh thực tế trên website để xác nhận xe còn sẵn trước khi ghé cửa hàng ký hợp đồng.',
+        ],
+      },
+      {
+        heading: '3. Thủ tục nhanh gọn: Không cần hộ khẩu, 2 CCCD không cần đặt cọc tiền',
+        paragraphs: [
+          'Bạn chỉ cần mang theo Căn cước công dân (CCCD) và Bằng lái xe hợp lệ. Nếu đi theo cặp đôi hoặc nhóm có 2 CCCD để lại làm thủ tục thuê xe, bạn được miễn đặt cọc tiền (0đ). Trường hợp chỉ để lại 1 CCCD, mức cọc rõ ràng là 1.000.000đ cho xe số/xe côn tay hoặc 2.000.000đ cho xe tay ga.',
+        ],
+        bullets: [
+          'Yamaha Sirius (xe số, 8 xe): 100.000–120.000đ/ngày — tiện đi đèo Hải Vân, lên đỉnh Sơn Trà, nhóm bạn.',
+          'Honda Vision (xe ga, 3 xe): 130.000–150.000đ/ngày — nhẹ nhàng, dễ chạy phố & biển Mỹ Khê.',
+          'Honda Air Blade (xe ga, 5 xe): 150.000–180.000đ/ngày — đầm chắc đi 2 người, cốp tiện lợi đi Bà Nà Hills.',
+          'Honda Lead (1 xe #08, 150.000đ/ngày): Cốp siêu rộng ~37 lít, chứa gọn balo hoặc túi đồ cá nhân.',
+        ],
+      },
+    ],
+    checklistTitle: 'Checklist trước khi ghé 199-201 Tôn Đức Thắng',
+    checklistItems: [
+      'Gọi hoặc nhắn Zalo 0931 981 789 kiểm tra mẫu xe & mã ảnh còn sẵn tại cửa hàng.',
+      'Chuẩn bị sẵn CCCD + Bằng lái xe hợp lệ (ưu tiên 2 CCCD để không cần đặt cọc tiền).',
+      'Ghé trực tiếp 199-201 Tôn Đức Thắng (đối diện cổng chính Bến xe Trung tâm Đà Nẵng) trong khung giờ 05:00–20:30.',
+    ],
+    hubLinks: [
+      { label: 'Trang chủ Cho Thuê Xe Máy Tấn Đạt – Đối diện Bến xe Đà Nẵng', href: '/' },
+      { label: 'Bảng giá 6 dòng xe & 19 ảnh thực tế tại cửa hàng', href: '/#xe-cho-thue' },
+      { label: 'Quy định giấy tờ & đặt cọc 2 CCCD miễn cọc', href: '/#quy-dinh' },
+      { label: 'Kinh nghiệm thuê xe máy đi Đèo Hải Vân từ Liên Chiểu', href: '/cam-nang/deo-hai-van/' },
+    ],
+  },
 ];
 
 const GUIDE_MAP = new Map(GUIDE_ARTICLES.map((g) => [normalizePath(g.path), g]));

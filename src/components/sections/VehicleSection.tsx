@@ -113,6 +113,37 @@ export function VehicleSection() {
           danh mục).
         </p>
 
+        <div className="td-price-table-wrap" aria-label="Bảng giá tổng hợp thuê xe máy theo ngày">
+          <table className="td-price-table">
+            <thead>
+              <tr>
+                <th scope="col">Dòng xe</th>
+                <th scope="col">Loại xe</th>
+                <th scope="col">Số lượng</th>
+                <th scope="col">Giá thuê / ngày</th>
+                <th scope="col">Đặt cọc (2 CCCD / 1 CCCD)</th>
+                <th scope="col">Cung đường phù hợp</th>
+              </tr>
+            </thead>
+            <tbody>
+              {VEHICLE_MODELS.map((model) => {
+                const oneIdDeposit =
+                  model.vehicleType === 'Xe tay ga' ? '2.000.000đ' : '1.000.000đ';
+                return (
+                  <tr key={model.id}>
+                    <th scope="row">{model.name}</th>
+                    <td>{model.vehicleType}</td>
+                    <td>{model.quantity} xe</td>
+                    <td className="td-mono td-price-table__rate">{model.priceDisplay}</td>
+                    <td>0đ (2 CCCD) / {oneIdDeposit} (1 CCCD)</td>
+                    <td>{model.recommendedRoutes}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+
         <div className="td-vehicle-grid">
           {visibleModels.map((model) => (
             <ModelCard

@@ -78,4 +78,13 @@
       <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-12.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://chothuexemay.quangdev.id.vn/cam-nang/ben-xe-ga-san-bay-da-nang/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://chothuexemay.quangdev.id.vn/images/vehicles/optimized/xe-10.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
