@@ -34,7 +34,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-routes',
     question: 'Đi đèo Hải Vân, Bà Nà Hills hoặc bán đảo Sơn Trà nên thuê xe nào?',
     answer:
-      'Nếu đi đèo Hải Vân hoặc bán đảo Sơn Trà, bạn có thể chọn xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày). Với hành trình Bà Nà Hills, Sơn Trà hoặc đi 2 người cần đầm chắc và cốp rộng, Honda Air Blade (150.000–180.000đ/ngày) là lựa chọn phù hợp; còn di chuyển nội thành, biển Mỹ Khê, Ngũ Hành Sơn và Hội An có thể chọn Honda Vision, Honda Lead hoặc Yamaha Janus.',
+      'Nếu đi đèo Hải Vân hoặc lên các đoạn dốc cao trên bán đảo Sơn Trà (như Đỉnh Bàn Cờ, Cây Đa), bạn nên chọn xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để chủ động trả số và tuân thủ quy định không đi xe tay ga lên các tuyến dốc cao ở Sơn Trà. Với hành trình Bà Nà Hills, tuyến ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt hoặc đi 2 người cần đầm chắc và cốp rộng, Honda Air Blade (150.000–180.000đ/ngày) là lựa chọn phù hợp; còn di chuyển nội thành, biển Mỹ Khê, Ngũ Hành Sơn và Hội An có thể chọn Honda Vision, Honda Lead hoặc Yamaha Janus.',
   },
   {
     id: 'faq-contact',
@@ -46,7 +46,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-duration',
     question: 'Giờ mở cửa của cửa hàng và thời gian thuê xe được xác định như thế nào?',
     answer:
-      'Cửa hàng Cho Thuê Xe Máy Tấn Đạt mở cửa từ 05:00 đến 20:30 hằng ngày (Thứ Hai đến Chủ Nhật). Giá thuê niêm yết theo đơn vị ngày (VNĐ/ngày); khung giờ nhận – trả xe dự kiến và thời gian tính thuê cụ thể sẽ được trao đổi trước qua 0931 981 789 và ghi rõ khi hai bên làm hợp đồng trực tiếp tại cửa hàng.',
+      'Cửa hàng Cho Thuê Xe Máy Tấn Đạt mở cửa từ 05:00 sáng đến 20:30 hằng ngày (Thứ Hai đến Chủ Nhật), thuận tiện cho khách xuống xe khách sáng sớm tại Bến xe Trung tâm hoặc xuất phát sớm đi đèo Hải Vân, Bà Nà Hills. Giá thuê niêm yết theo đơn vị ngày (VNĐ/ngày); khung giờ nhận – trả xe dự kiến và thời gian tính thuê cụ thể sẽ được trao đổi trước qua 0931 981 789 và ghi rõ khi hai bên làm hợp đồng trực tiếp tại cửa hàng.',
   },
   {
     id: 'faq-helmet-support',

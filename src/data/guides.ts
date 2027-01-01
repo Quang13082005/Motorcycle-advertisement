@@ -99,7 +99,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-air-blade', 'yamaha-sirius', 'yamaha-exciter', 'honda-vision'],
     coverPhotoId: 'xe-02',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-01',
     sections: [
       {
         heading: '1. Tuyến Bà Nà Hills: Thuận tiện đi thẳng từ trục Tôn Đức Thắng – Hoàng Văn Thái',
@@ -109,10 +109,10 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         ],
       },
       {
-        heading: '2. Tuyến Bán đảo Sơn Trà: Lưu ý độ dốc lớn sau đoạn Chùa Linh Úng',
+        heading: '2. Tuyến Bán đảo Sơn Trà: Quy định xe tay ga & tuyến dốc cao sau Chùa Linh Úng',
         paragraphs: [
-          'Nếu chỉ tham quan trục đường ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt, đường khá đẹp và dễ đi đối với cả Honda Vision (130.000–150.000đ/ngày) hay Yamaha Janus (150.000đ/ngày).',
-          'Tuy nhiên, nếu bạn chạy sâu lên các điểm cao trên Bán đảo Sơn Trà như khu vực Đỉnh Bàn Cờ hoặc Cây Đa ngàn năm, nhiều đoạn có độ dốc lớn và cua gắt. Lúc này bạn nên ưu tiên xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để leo dốc khỏe và xuống dốc an toàn hơn.',
+          'Nếu chỉ tham quan trục đường ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt, đường rộng và độ dốc thoải nên phù hợp với các dòng xe tay ga như Honda Vision (130.000–150.000đ/ngày), Honda Air Blade (150.000–180.000đ/ngày) hay Yamaha Janus (150.000đ/ngày).',
+          'Tuy nhiên, tại Bán đảo Sơn Trà có quy định không cho xe tay ga đi lên các tuyến đường đèo dốc gắt phía trên (như đoạn hướng lên Đỉnh Bàn Cờ hoặc Cây Đa ngàn năm) để phòng ngừa mất phanh khi đổ dốc. Vì vậy, nếu lịch trình của bạn có đi sâu lên các điểm cao trên Sơn Trà, hãy chọn xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để leo dốc khỏe, về số ghìm máy khi xuống dốc và đi đúng quy định an toàn.',
         ],
       },
       {

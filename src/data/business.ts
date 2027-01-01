@@ -16,7 +16,7 @@ export const BUSINESS = {
   phoneHref: 'tel:+84931981789',
   zaloDisplay: '0931 981 789',
   zaloHref: 'https://zalo.me/0931981789',
-  copyrightYear: 2026,
+  copyrightYear: 2027,
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
