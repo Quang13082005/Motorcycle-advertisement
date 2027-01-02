@@ -38,7 +38,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/deo-hai-van/',
     shortTitle: 'Đi Đèo Hải Vân – Lăng Cô',
     eyebrow: 'Cẩm nang cung đường đèo',
-    title: 'Kinh Nghiệm Thuê Xe Máy Đi Đèo Hải Vân Từ Liên Chiểu, Đà Nẵng | Tấn Đạt',
+    title: 'Thuê Xe Máy Đi Đèo Hải Vân Từ Liên Chiểu Đà Nẵng | Tấn Đạt',
     metaDescription:
       'Hướng dẫn chọn xe máy đi Đèo Hải Vân – Lăng Cô từ 199-201 Tôn Đức Thắng, Liên Chiểu, Đà Nẵng (đối diện Bến xe Trung tâm). Gợi ý Yamaha Sirius (80.000–120.000đ/ngày), Exciter, Air Blade và lưu ý đổ đèo an toàn.',
     h1: 'Kinh nghiệm thuê xe máy đi Đèo Hải Vân – Lăng Cô từ Liên Chiểu, Đà Nẵng',
@@ -89,7 +89,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/ba-na-son-tra/',
     shortTitle: 'Đi Bà Nà Hills & Sơn Trà',
     eyebrow: 'Hướng dẫn chọn xe theo địa hình',
-    title: 'Thuê Xe Máy Đi Bà Nà Hills & Bán Đảo Sơn Trà Chọn Xe Nào? | Tấn Đạt',
+    title: 'Thuê Xe Máy Đi Bà Nà Hills & Sơn Trà Chọn Xe Nào? | Tấn Đạt',
     metaDescription:
       'So sánh địa hình tuyến Bà Nà Hills (đường trường Hoàng Văn Thái) và Bán đảo Sơn Trà (dốc đứng). Gợi ý thuê Honda Air Blade, Yamaha Sirius, Exciter hoặc Vision tại Cho Thuê Xe Máy Tấn Đạt Đà Nẵng.',
     h1: 'Hướng dẫn thuê xe máy đi Bà Nà Hills và Bán đảo Sơn Trà',
@@ -136,7 +136,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/my-khe-hoi-an/',
     shortTitle: 'Biển Mỹ Khê – Ngũ Hành Sơn – Hội An',
     eyebrow: 'Lộ trình đường bằng & dạo phố',
-    title: 'Thuê Xe Máy Dạo Biển Mỹ Khê, Ngũ Hành Sơn & Phố Cổ Hội An | Tấn Đạt',
+    title: 'Thuê Xe Máy Đi Mỹ Khê, Ngũ Hành Sơn & Hội An | Tấn Đạt',
     metaDescription:
       'Gợi ý thuê xe tay ga nhẹ, cốp rộng (Honda Vision, Honda Lead, Yamaha Janus) đi nội thành Đà Nẵng, Cầu Rồng, biển Mỹ Khê, Ngũ Hành Sơn và Phố cổ Hội An tại Cho Thuê Xe Máy Tấn Đạt (80.000–180.000đ/ngày).',
     h1: 'Lộ trình xe máy nội thành Đà Nẵng – Biển Mỹ Khê – Ngũ Hành Sơn – Hội An',
@@ -185,7 +185,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/chon-xe-thu-tuc/',
     shortTitle: 'Chọn 6 dòng xe & thủ tục 2 CCCD',
     eyebrow: 'Bảng giá & thủ tục xác nhận',
-    title: 'Bảng Giá 6 Dòng Xe & Thủ Tục Thuê Xe Không Cần Cọc Tiền (2 CCCD) | Tấn Đạt',
+    title: 'Bảng Giá Xe Từ 80.000đ & Thủ Tục 2 CCCD Không Cọc | Tấn Đạt',
     metaDescription:
       'Tổng hợp đầy đủ 6 dòng xe cho thuê (80.000–180.000đ/ngày), quy định để 2 CCCD miễn cọc tiền và hướng dẫn khách từ Bến xe Trung tâm, Hòa Khánh, Sân bay, Ga Đà Nẵng đến 199-201 Tôn Đức Thắng.',
     h1: 'Cách chọn 6 dòng xe máy & thủ tục thuê xe 2 CCCD miễn cọc tiền tại Đà Nẵng',
@@ -243,7 +243,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/an-uong-da-nang/',
     shortTitle: 'Ăn uống Đà Nẵng bằng xe máy',
     eyebrow: 'Ẩm thực & di chuyển bằng xe máy',
-    title: 'Ăn Uống Ở Đâu Tại Đà Nẵng? Lộ Trình Food Tour Bằng Xe Máy Từ Liên Chiểu | Tấn Đạt',
+    title: 'Ăn Uống Ở Đâu Đà Nẵng? Food Tour Xe Máy Liên Chiểu | Tấn Đạt',
     metaDescription:
       'Gợi ý các khu ăn uống đặc sản Đà Nẵng thuận tiện chạy xe máy từ Chợ Hòa Khánh (Liên Chiểu), Chợ Cồn – Chợ Hàn (Hải Châu) đến hải sản biển Mỹ Khê. Chọn xe cốp rộng tại Cho Thuê Xe Máy Tấn Đạt.',
     h1: 'Ăn uống ở đâu tại Đà Nẵng? Lộ trình chạy xe máy qua 3 khu ẩm thực nổi bật',
@@ -295,7 +295,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/luu-tru-da-nang/',
     shortTitle: 'Chọn khu vực nghỉ ngơi & thuê xe',
     eyebrow: 'Lưu trú & kết nối di chuyển',
-    title: 'Nghỉ Ở Đâu Tại Đà Nẵng? Chọn Khu Lưu Trú Thuận Tiện Thuê Xe Máy | Tấn Đạt',
+    title: 'Nghỉ Ở Đâu Đà Nẵng? Chọn Khu Lưu Trú & Thuê Xe 05h | Tấn Đạt',
     metaDescription:
       'So sánh 4 khu vực nghỉ ngơi tại Đà Nẵng (Mỹ Khê – An Thượng, Hải Châu – sông Hàn, Ngũ Hành Sơn, Liên Chiểu) và kinh nghiệm nhận xe máy từ 05:00 sáng với chính sách 2 CCCD miễn cọc tại Tấn Đạt.',
     h1: 'Nghỉ ở đâu tại Đà Nẵng? Kinh nghiệm chọn khu lưu trú và thuê xe máy tiện đường',
@@ -353,7 +353,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     path: '/cam-nang/ben-xe-ga-san-bay-da-nang/',
     shortTitle: 'Bến xe, Ga & Sân bay Đà Nẵng',
     eyebrow: 'Hướng dẫn điểm đón & nhận xe',
-    title: 'Thuê Xe Máy Gần Bến Xe, Ga & Sân Bay Đà Nẵng: Hướng Dẫn Nhận Xe | Tấn Đạt',
+    title: 'Thuê Xe Máy Bến Xe, Ga & Sân Bay Đà Nẵng Từ 80k | Tấn Đạt',
     metaDescription:
       'Hướng dẫn thuê xe máy khi đến Bến xe Trung tâm Đà Nẵng (ngay đối diện 199-201 Tôn Đức Thắng), Ga Đà Nẵng và Sân bay Đà Nẵng. Mở cửa 05:00–20:30, 2 CCCD miễn cọc tiền, xem trước 19 ảnh xe thực tế.',
     h1: 'Hướng dẫn thuê xe máy từ Bến xe Trung tâm, Ga Đà Nẵng & Sân bay Đà Nẵng',
