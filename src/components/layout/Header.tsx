@@ -20,7 +20,7 @@ import { Button } from '../ui/Button';
 
 const DRAWER_META: Record<string, { subtitle: string; icon: typeof Home }> = {
   '#trang-chu': { subtitle: 'Tổng quan dịch vụ tại Đà Nẵng', icon: Home },
-  '#xe-cho-thue': { subtitle: '6 dòng xe từ 100.000đ/ngày', icon: Bike },
+  '#xe-cho-thue': { subtitle: '6 dòng xe từ 80.000đ/ngày', icon: Bike },
   '#gioi-thieu': { subtitle: 'Thông tin cửa hàng & ưu điểm', icon: Compass },
   '#quy-dinh': { subtitle: 'CCCD, bằng lái & mức cọc', icon: FileText },
   '#cam-nang-cung-duong': { subtitle: 'Đèo Hải Vân, Bà Nà, Sơn Trà, Hội An', icon: Compass },

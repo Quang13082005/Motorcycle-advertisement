@@ -40,7 +40,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     eyebrow: 'Cẩm nang cung đường đèo',
     title: 'Kinh Nghiệm Thuê Xe Máy Đi Đèo Hải Vân Từ Liên Chiểu, Đà Nẵng | Tấn Đạt',
     metaDescription:
-      'Hướng dẫn chọn xe máy đi Đèo Hải Vân – Lăng Cô từ 199-201 Tôn Đức Thắng, Liên Chiểu, Đà Nẵng (đối diện Bến xe Trung tâm). Gợi ý Yamaha Sirius (100.000–120.000đ/ngày), Exciter, Air Blade và lưu ý đổ đèo an toàn.',
+      'Hướng dẫn chọn xe máy đi Đèo Hải Vân – Lăng Cô từ 199-201 Tôn Đức Thắng, Liên Chiểu, Đà Nẵng (đối diện Bến xe Trung tâm). Gợi ý Yamaha Sirius (80.000–120.000đ/ngày), Exciter, Air Blade và lưu ý đổ đèo an toàn.',
     h1: 'Kinh nghiệm thuê xe máy đi Đèo Hải Vân – Lăng Cô từ Liên Chiểu, Đà Nẵng',
     lead: 'Xuất phát từ 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu (ngay đối diện cổng chính Bến xe Trung tâm Đà Nẵng), bạn đi thẳng trục Tôn Đức Thắng – Nguyễn Lương Bằng là hướng lên chân Đèo Hải Vân. Bài viết tổng hợp cách chọn xe phù hợp và các lưu ý kiểm tra xe thực tế trước khi chạy đèo.',
     readingTime: '4 phút đọc',
@@ -48,7 +48,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['yamaha-sirius', 'yamaha-exciter', 'honda-air-blade'],
     coverPhotoId: 'xe-16',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. Lợi thế xuất phát từ Liên Chiểu khi đi Đèo Hải Vân',
@@ -63,7 +63,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           'Đèo Hải Vân có nhiều khúc cua tay áo liên tiếp và độ dốc thay đổi liên tục. Khi chọn xe trong danh mục 6 dòng xe của Tấn Đạt, bạn nên ưu tiên xe số hoặc xe côn tay để chủ động trả số hãm tốc khi xuống đèo, hạn chế tình trạng rà phanh liên tục gây nóng phanh.',
         ],
         bullets: [
-          'Yamaha Sirius (xe số, 100.000–120.000đ/ngày, 8 xe có ảnh thực tế): Trọng lượng nhẹ, nước đề bốc, dễ vào số thấp (số 2 hoặc số 3) để ghìm máy khi đổ đèo; phù hợp cả đi một mình hoặc theo nhóm bạn.',
+          'Yamaha Sirius (xe số, 80.000–120.000đ/ngày, 8 xe có ảnh thực tế): Trọng lượng nhẹ, nước đề bốc, dễ vào số thấp (số 2 hoặc số 3) để ghìm máy khi đổ đèo; phù hợp cả đi một mình hoặc theo nhóm bạn.',
           'Yamaha Exciter (xe côn tay 150, 150.000đ/ngày, ảnh #12): Lực kéo tốt, lốp bản lớn bám đường ổn định khi vào cua, dành cho người đã có kinh nghiệm điều khiển xe côn tay.',
           'Honda Air Blade (xe tay ga, 150.000–180.000đ/ngày, 5 xe): Nếu đi 2 người quen dùng xe ga và cần cốp chứa đồ rộng, Air Blade có khung sườn đầm chắc hơn xe ga cỡ nhỏ; cần lưu ý bóp nhả phanh đúng kỹ thuật và không thả trôi xe khi xuống dốc.',
         ],
@@ -99,7 +99,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-air-blade', 'yamaha-sirius', 'yamaha-exciter', 'honda-vision'],
     coverPhotoId: 'xe-02',
     publishedDate: '2026-12-31',
-    modifiedDate: '2027-01-01',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. Tuyến Bà Nà Hills: Thuận tiện đi thẳng từ trục Tôn Đức Thắng – Hoàng Văn Thái',
@@ -112,7 +112,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         heading: '2. Tuyến Bán đảo Sơn Trà: Quy định xe tay ga & tuyến dốc cao sau Chùa Linh Úng',
         paragraphs: [
           'Nếu chỉ tham quan trục đường ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt, đường rộng và độ dốc thoải nên phù hợp với các dòng xe tay ga như Honda Vision (130.000–150.000đ/ngày), Honda Air Blade (150.000–180.000đ/ngày) hay Yamaha Janus (150.000đ/ngày).',
-          'Tuy nhiên, tại Bán đảo Sơn Trà có quy định không cho xe tay ga đi lên các tuyến đường đèo dốc gắt phía trên (như đoạn hướng lên Đỉnh Bàn Cờ hoặc Cây Đa ngàn năm) để phòng ngừa mất phanh khi đổ dốc. Vì vậy, nếu lịch trình của bạn có đi sâu lên các điểm cao trên Sơn Trà, hãy chọn xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để leo dốc khỏe, về số ghìm máy khi xuống dốc và đi đúng quy định an toàn.',
+          'Tuy nhiên, tại Bán đảo Sơn Trà có quy định không cho xe tay ga đi lên các tuyến đường đèo dốc gắt phía trên (như đoạn hướng lên Đỉnh Bàn Cờ hoặc Cây Đa ngàn năm) để phòng ngừa mất phanh khi đổ dốc. Vì vậy, nếu lịch trình của bạn có đi sâu lên các điểm cao trên Sơn Trà, hãy chọn xe số Yamaha Sirius (80.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để leo dốc khỏe, về số ghìm máy khi xuống dốc và đi đúng quy định an toàn.',
         ],
       },
       {
@@ -126,7 +126,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     checklistTitle: 'Gợi ý nhanh theo tuyến điểm',
     checklistItems: [
       'Đi Bà Nà Hills 2 người cần đầm chắc & cốp chứa áo khoác: ưu tiên Honda Air Blade (150.000–180.000đ/ngày).',
-      'Đi Sơn Trà lên điểm dốc cao: chọn Yamaha Sirius (100.000–120.000đ/ngày) hoặc Yamaha Exciter (150.000đ/ngày).',
+      'Đi Sơn Trà lên điểm dốc cao: chọn Yamaha Sirius (80.000–120.000đ/ngày) hoặc Yamaha Exciter (150.000đ/ngày).',
       'Chỉ dạo biển Hoàng Sa – Chùa Linh Úng: Honda Vision (130.000–150.000đ/ngày) chạy nhẹ, êm và tiết kiệm.',
       'Thống nhất khung giờ trả xe (trước 20:30) ngay khi ký hợp đồng tại 199-201 Tôn Đức Thắng.',
     ],
@@ -138,7 +138,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     eyebrow: 'Lộ trình đường bằng & dạo phố',
     title: 'Thuê Xe Máy Dạo Biển Mỹ Khê, Ngũ Hành Sơn & Phố Cổ Hội An | Tấn Đạt',
     metaDescription:
-      'Gợi ý thuê xe tay ga nhẹ, cốp rộng (Honda Vision, Honda Lead, Yamaha Janus) đi nội thành Đà Nẵng, Cầu Rồng, biển Mỹ Khê, Ngũ Hành Sơn và Phố cổ Hội An tại Cho Thuê Xe Máy Tấn Đạt (100.000–180.000đ/ngày).',
+      'Gợi ý thuê xe tay ga nhẹ, cốp rộng (Honda Vision, Honda Lead, Yamaha Janus) đi nội thành Đà Nẵng, Cầu Rồng, biển Mỹ Khê, Ngũ Hành Sơn và Phố cổ Hội An tại Cho Thuê Xe Máy Tấn Đạt (80.000–180.000đ/ngày).',
     h1: 'Lộ trình xe máy nội thành Đà Nẵng – Biển Mỹ Khê – Ngũ Hành Sơn – Hội An',
     lead: 'Với các điểm tham quan nội thành và cung đường ven biển Trường Sa – Võ Nguyên Giáp chạy thẳng vào Hội An, địa hình hoàn toàn bằng phẳng. Đây là cung đường lý tưởng cho các dòng xe tay ga êm ái, dễ điều khiển và có cốp tiện dụng.',
     readingTime: '3 phút đọc',
@@ -146,7 +146,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-vision', 'honda-lead', 'yamaha-janus'],
     coverPhotoId: 'xe-10',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. Ba mẫu xe tay ga phù hợp nhất cho cung đường biển và phố cổ',
@@ -187,7 +187,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     eyebrow: 'Bảng giá & thủ tục xác nhận',
     title: 'Bảng Giá 6 Dòng Xe & Thủ Tục Thuê Xe Không Cần Cọc Tiền (2 CCCD) | Tấn Đạt',
     metaDescription:
-      'Tổng hợp đầy đủ 6 dòng xe cho thuê (100.000–180.000đ/ngày), quy định để 2 CCCD miễn cọc tiền và hướng dẫn khách từ Bến xe Trung tâm, Hòa Khánh, Sân bay, Ga Đà Nẵng đến 199-201 Tôn Đức Thắng.',
+      'Tổng hợp đầy đủ 6 dòng xe cho thuê (80.000–180.000đ/ngày), quy định để 2 CCCD miễn cọc tiền và hướng dẫn khách từ Bến xe Trung tâm, Hòa Khánh, Sân bay, Ga Đà Nẵng đến 199-201 Tôn Đức Thắng.',
     h1: 'Cách chọn 6 dòng xe máy & thủ tục thuê xe 2 CCCD miễn cọc tiền tại Đà Nẵng',
     lead: 'Mọi thông tin về giá thuê theo ngày, quy định đặt cọc và cách nhận xe tại Cho Thuê Xe Máy Tấn Đạt đều được công khai minh bạch để khách chủ động chuẩn bị trước khi tới 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu.',
     readingTime: '4 phút đọc',
@@ -195,15 +195,15 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['yamaha-sirius', 'honda-vision', 'honda-air-blade', 'honda-lead', 'yamaha-janus', 'yamaha-exciter'],
     coverPhotoId: 'xe-08',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. So sánh nhanh 6 dòng xe chính thức có ảnh thực tế tại cửa hàng',
         paragraphs: [
-          'Website chính thức hiển thị ảnh chụp thực tế của 19 xe thuộc 6 dòng xe Honda & Yamaha (cùng ảnh #07 Honda Blade 110 để khách liên hệ xác nhận nếu quan tâm). Mức giá thuê niêm yết theo đơn vị VNĐ/ngày từ 100.000đ đến 180.000đ/ngày:',
+          'Website chính thức hiển thị ảnh chụp thực tế của 19 xe thuộc 6 dòng xe Honda & Yamaha (cùng ảnh #07 Honda Blade 110 để khách liên hệ xác nhận nếu quan tâm). Mức giá thuê niêm yết theo đơn vị VNĐ/ngày từ 80.000đ đến 180.000đ/ngày:',
         ],
         bullets: [
-          'Yamaha Sirius (8 xe, Xe số): 100.000–120.000đ/ngày — phù hợp đi đèo Hải Vân, Sơn Trà, nhóm bạn.',
+          'Yamaha Sirius (8 xe, Xe số): 80.000–120.000đ/ngày — phù hợp đi đèo Hải Vân, Sơn Trà, nhóm bạn.',
           'Honda Vision (3 xe, Xe tay ga): 130.000–150.000đ/ngày — gọn nhẹ, êm ái đi phố, Mỹ Khê, Hội An.',
           'Honda Air Blade (5 xe, Xe tay ga): 150.000–180.000đ/ngày — đầm chắc đi 2 người, Bà Nà Hills, Sơn Trà.',
           'Honda Lead (1 xe #08, Xe tay ga): 150.000đ/ngày — cốp rộng ~37 lít, sàn để chân phẳng.',
@@ -253,13 +253,13 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-lead', 'honda-vision', 'yamaha-janus'],
     coverPhotoId: 'xe-13',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. Khu Hòa Khánh – Liên Chiểu: Tiện ghé ngay gần 199-201 Tôn Đức Thắng',
         paragraphs: [
           'Nếu bạn vừa nhận xe sớm tại Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu — đối diện cổng chính Bến xe Trung tâm Đà Nẵng), khu vực Hòa Khánh quanh trục Tôn Đức Thắng, ĐH Bách Khoa và Ngô Văn Sở có rất nhiều món ăn sáng và ăn vặt bình dân.',
-          'Buổi chiều tối, khu Chợ Hòa Khánh và Chợ đêm Hòa Khánh tập trung đa dạng bún mắm nêm, bánh căn, ốc hút, lẩu nướng giá hợp lý. Khách thuê Yamaha Sirius (100.000–120.000đ/ngày) hoặc Honda Vision (130.000–150.000đ/ngày) rất dễ dừng đỗ dọc các tuyến phố nhỏ.',
+          'Buổi chiều tối, khu Chợ Hòa Khánh và Chợ đêm Hòa Khánh tập trung đa dạng bún mắm nêm, bánh căn, ốc hút, lẩu nướng giá hợp lý. Khách thuê Yamaha Sirius (80.000–120.000đ/ngày) hoặc Honda Vision (130.000–150.000đ/ngày) rất dễ dừng đỗ dọc các tuyến phố nhỏ.',
         ],
       },
       {
@@ -305,7 +305,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-air-blade', 'honda-vision', 'yamaha-sirius'],
     coverPhotoId: 'xe-12',
     publishedDate: '2026-12-31',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. So sánh 4 khu vực nghỉ ngơi phổ biến theo nhu cầu di chuyển bằng xe máy',
@@ -343,7 +343,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     ],
     hubLinks: [
       { label: 'Trang chủ Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng)', href: '/' },
-      { label: 'Xem bảng giá thuê xe 100.000–180.000đ/ngày', href: '/#xe-cho-thue' },
+      { label: 'Xem bảng giá thuê xe 80.000–180.000đ/ngày', href: '/#xe-cho-thue' },
       { label: 'Hướng dẫn chọn 6 dòng xe & thủ tục 2 CCCD', href: '/cam-nang/chon-xe-thu-tuc/' },
       { label: 'Kinh nghiệm đi Bà Nà Hills & Bán đảo Sơn Trà', href: '/cam-nang/ba-na-son-tra/' },
     ],
@@ -363,7 +363,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     recommendedModelIds: ['honda-vision', 'yamaha-sirius', 'honda-air-blade', 'honda-lead'],
     coverPhotoId: 'xe-10',
     publishedDate: '2027-01-01',
-    modifiedDate: '2027-01-01',
+    modifiedDate: '2027-01-02',
     sections: [
       {
         heading: '1. Khách xuống Bến xe Trung tâm Đà Nẵng: Đi bộ qua đường nhận xe từ 05:00 sáng',
@@ -385,7 +385,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           'Bạn chỉ cần mang theo Căn cước công dân (CCCD) và Bằng lái xe hợp lệ. Nếu đi theo cặp đôi hoặc nhóm có 2 CCCD để lại làm thủ tục thuê xe, bạn được miễn đặt cọc tiền (0đ). Trường hợp chỉ để lại 1 CCCD, mức cọc rõ ràng là 1.000.000đ cho xe số/xe côn tay hoặc 2.000.000đ cho xe tay ga.',
         ],
         bullets: [
-          'Yamaha Sirius (xe số, 8 xe): 100.000–120.000đ/ngày — tiện đi đèo Hải Vân, lên đỉnh Sơn Trà, nhóm bạn.',
+          'Yamaha Sirius (xe số, 8 xe): 80.000–120.000đ/ngày — tiện đi đèo Hải Vân, lên đỉnh Sơn Trà, nhóm bạn.',
           'Honda Vision (xe ga, 3 xe): 130.000–150.000đ/ngày — nhẹ nhàng, dễ chạy phố & biển Mỹ Khê.',
           'Honda Air Blade (xe ga, 5 xe): 150.000–180.000đ/ngày — đầm chắc đi 2 người, cốp tiện lợi đi Bà Nà Hills.',
           'Honda Lead (1 xe #08, 150.000đ/ngày): Cốp siêu rộng ~37 lít, chứa gọn balo hoặc túi đồ cá nhân.',

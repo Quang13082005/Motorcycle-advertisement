@@ -33,7 +33,7 @@ export const HERO_CONTENT = {
   headline: 'Cho Thuê Xe Máy Đà Nẵng – Tấn Đạt',
   slogan: 'Chủ động hành trình – Tự do khám phá Đà Nẵng.',
   description:
-    'Mở cửa 05:00–20:30 hằng ngày tại đối diện cổng chính Bến xe Trung tâm Đà Nẵng, giá từ 100.000đ/ngày (Sirius, Vision, Air Blade, Lead, Janus, Exciter). Làm hợp đồng trực tiếp, để lại 2 CCCD miễn đặt cọc tiền và cấp mũ bảo hiểm khi thuê xe.',
+    'Mở cửa 05:00–20:30 hằng ngày tại đối diện cổng chính Bến xe Trung tâm Đà Nẵng, giá từ 80.000đ/ngày (Sirius, Vision, Air Blade, Lead, Janus, Exciter). Làm hợp đồng trực tiếp, để lại 2 CCCD miễn đặt cọc tiền và cấp mũ bảo hiểm khi thuê xe.',
   ctaCall: 'Gọi 0931 981 789',
   ctaZalo: 'Nhắn Zalo ngay',
   ctaExplore: 'Khám phá các dòng xe',

@@ -28,13 +28,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-pricing',
     question: 'Giá thuê xe máy theo ngày tại Cho Thuê Xe Máy Tấn Đạt là bao nhiêu?',
     answer:
-      'Giá thuê tính theo đơn vị VNĐ/ngày từ 100.000đ đến 180.000đ/ngày tùy dòng xe: Yamaha Sirius 100.000–120.000đ/ngày, Honda Vision 130.000–150.000đ/ngày, Honda Lead 150.000đ/ngày, Yamaha Janus 150.000đ/ngày, Yamaha Exciter 150.000đ/ngày và Honda Air Blade 150.000–180.000đ/ngày.',
+      'Giá thuê tính theo đơn vị VNĐ/ngày từ 80.000đ đến 180.000đ/ngày tùy dòng xe: Yamaha Sirius 80.000–120.000đ/ngày, Honda Vision 130.000–150.000đ/ngày, Honda Lead 150.000đ/ngày, Yamaha Janus 150.000đ/ngày, Yamaha Exciter 150.000đ/ngày và Honda Air Blade 150.000–180.000đ/ngày.',
   },
   {
     id: 'faq-routes',
     question: 'Đi đèo Hải Vân, Bà Nà Hills hoặc bán đảo Sơn Trà nên thuê xe nào?',
     answer:
-      'Nếu đi đèo Hải Vân hoặc lên các đoạn dốc cao trên bán đảo Sơn Trà (như Đỉnh Bàn Cờ, Cây Đa), bạn nên chọn xe số Yamaha Sirius (100.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để chủ động trả số và tuân thủ quy định không đi xe tay ga lên các tuyến dốc cao ở Sơn Trà. Với hành trình Bà Nà Hills, tuyến ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt hoặc đi 2 người cần đầm chắc và cốp rộng, Honda Air Blade (150.000–180.000đ/ngày) là lựa chọn phù hợp; còn di chuyển nội thành, biển Mỹ Khê, Ngũ Hành Sơn và Hội An có thể chọn Honda Vision, Honda Lead hoặc Yamaha Janus.',
+      'Nếu đi đèo Hải Vân hoặc lên các đoạn dốc cao trên bán đảo Sơn Trà (như Đỉnh Bàn Cờ, Cây Đa), bạn nên chọn xe số Yamaha Sirius (80.000–120.000đ/ngày) hoặc xe côn tay Yamaha Exciter (150.000đ/ngày) để chủ động trả số và tuân thủ quy định không đi xe tay ga lên các tuyến dốc cao ở Sơn Trà. Với hành trình Bà Nà Hills, tuyến ven biển Hoàng Sa đến Chùa Linh Úng Bãi Bụt hoặc đi 2 người cần đầm chắc và cốp rộng, Honda Air Blade (150.000–180.000đ/ngày) là lựa chọn phù hợp; còn di chuyển nội thành, biển Mỹ Khê, Ngũ Hành Sơn và Hội An có thể chọn Honda Vision, Honda Lead hoặc Yamaha Janus.',
   },
   {
     id: 'faq-contact',
@@ -68,9 +68,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'faq-no-household-book',
-    question: 'Thuê xe máy giá rẻ từ 100.000đ/ngày tại Tấn Đạt có cần hộ khẩu hay phát sinh phụ phí ẩn không?',
+    question: 'Thuê xe máy giá rẻ từ 80.000đ/ngày tại Tấn Đạt có cần hộ khẩu hay phát sinh phụ phí ẩn không?',
     answer:
-      'Không yêu cầu hộ khẩu. Khách thuê chỉ cần có CCCD và Bằng lái xe hợp lệ; để lại 2 CCCD được miễn đặt cọc tiền (0đ), hoặc để 1 CCCD đặt cọc 1.000.000đ (xe số/xe côn tay) hay 2.000.000đ (xe tay ga). Giá thuê niêm yết rõ ràng từ 100.000đ đến 180.000đ/ngày tùy dòng xe, cấp kèm mũ bảo hiểm miễn phí và thống nhất minh bạch mọi điều kiện trong hợp đồng tại 199-201 Tôn Đức Thắng trước khi nhận xe.',
+      'Không yêu cầu hộ khẩu. Khách thuê chỉ cần có CCCD và Bằng lái xe hợp lệ; để lại 2 CCCD được miễn đặt cọc tiền (0đ), hoặc để 1 CCCD đặt cọc 1.000.000đ (xe số/xe côn tay) hay 2.000.000đ (xe tay ga). Giá thuê niêm yết rõ ràng từ 80.000đ đến 180.000đ/ngày tùy dòng xe, cấp kèm mũ bảo hiểm miễn phí và thống nhất minh bạch mọi điều kiện trong hợp đồng tại 199-201 Tôn Đức Thắng trước khi nhận xe.',
   },
   {
     id: 'faq-inspection-fuel',

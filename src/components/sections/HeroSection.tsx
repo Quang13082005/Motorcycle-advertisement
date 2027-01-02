@@ -95,7 +95,7 @@ export function HeroSection() {
             </div>
             <div className="td-hero__fact">
               <dt>Giá thuê theo ngày</dt>
-              <dd>100.000–180.000đ/ngày</dd>
+              <dd>80.000–180.000đ/ngày</dd>
             </div>
             <div className="td-hero__fact">
               <dt>Địa chỉ cửa hàng</dt>

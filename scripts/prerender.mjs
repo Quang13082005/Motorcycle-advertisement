@@ -36,7 +36,7 @@ function buildGuideSchema(spec) {
         name: 'Cho Thuê Xe Máy Tấn Đạt',
         url: `${SITE_ORIGIN}/`,
         telephone: '+84931981789',
-        priceRange: '100.000đ - 180.000đ/ngày',
+        priceRange: '80.000đ - 180.000đ/ngày',
         image: `${SITE_ORIGIN}/images/vehicles/optimized/xe-02.jpg`,
         logo: `${SITE_ORIGIN}/images/brand/tan-dat-logo-512.png`,
         openingHours: 'Mo-Su 05:00-20:30',

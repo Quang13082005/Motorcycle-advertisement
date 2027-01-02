@@ -16,7 +16,7 @@ export function Footer({ isSubpage = false }: FooterProps) {
           <BrandMark subtitle={BUSINESS.brandName} href={isSubpage ? '/' : '#trang-chu'} />
           <p className="td-footer__intro">
             Dịch vụ cho thuê xe máy tại Đà Nẵng (làm hợp đồng tại cửa hàng, cấp mũ bảo hiểm khi
-            thuê xe), giá thuê theo ngày từ 100.000đ đến 180.000đ/ngày.
+            thuê xe), giá thuê theo ngày từ 80.000đ đến 180.000đ/ngày.
           </p>
           <p className="td-footer__area">
             <MapPin size={16} aria-hidden="true" />
