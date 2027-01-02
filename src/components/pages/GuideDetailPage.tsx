@@ -27,7 +27,12 @@ interface GuideDetailPageProps {
 export function GuideDetailPage({ guide }: GuideDetailPageProps) {
   const cover = getGuideCoverPhoto(guide);
   const recommendedModels = getGuideRecommendedModels(guide);
-  const relatedGuides = GUIDE_ARTICLES.filter((g) => g.slug !== guide.slug).slice(0, 3);
+  const currentIdx = GUIDE_ARTICLES.findIndex((g) => g.slug === guide.slug);
+  const rotatedGuides =
+    currentIdx >= 0
+      ? [...GUIDE_ARTICLES.slice(currentIdx + 1), ...GUIDE_ARTICLES.slice(0, currentIdx)]
+      : GUIDE_ARTICLES.filter((g) => g.slug !== guide.slug);
+  const relatedGuides = rotatedGuides.slice(0, 3);
   const hubLinks = guide.hubLinks ?? [
     { label: 'Trang chủ Cho Thuê Xe Máy Tấn Đạt (199-201 Tôn Đức Thắng)', href: '/' },
     { label: 'Xem bảng giá 6 dòng xe & 19 ảnh thực tế', href: '/#xe-cho-thue' },

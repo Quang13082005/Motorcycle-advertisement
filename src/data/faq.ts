@@ -72,4 +72,10 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       'Không yêu cầu hộ khẩu. Khách thuê chỉ cần có CCCD và Bằng lái xe hợp lệ; để lại 2 CCCD được miễn đặt cọc tiền (0đ), hoặc để 1 CCCD đặt cọc 1.000.000đ (xe số/xe côn tay) hay 2.000.000đ (xe tay ga). Giá thuê niêm yết rõ ràng từ 100.000đ đến 180.000đ/ngày tùy dòng xe, cấp kèm mũ bảo hiểm miễn phí và thống nhất minh bạch mọi điều kiện trong hợp đồng tại 199-201 Tôn Đức Thắng trước khi nhận xe.',
   },
+  {
+    id: 'faq-inspection-fuel',
+    question: 'Khi nhận xe tại Cho Thuê Xe Máy Tấn Đạt cần kiểm tra những gì và đổ xăng ở đâu?',
+    answer:
+      'Trước khi ký hợp đồng và nhận xe tại 199-201 Tôn Đức Thắng, Hòa Minh, Liên Chiểu, Đà Nẵng, khách hàng kiểm tra ngoại quan xe, phanh trước/sau, lốp, đèn pha, xi-nhan và còi cùng cửa hàng để thống nhất tình trạng xe ban đầu. Sau khi nhận xe và mũ bảo hiểm miễn phí kèm theo, bạn có thể ghé các cây xăng trên trục Tôn Đức Thắng hoặc khu vực Liên Chiểu ngay gần cửa hàng để đổ xăng trước khi khởi hành đi trung tâm, đèo Hải Vân hay Bà Nà Hills.',
+  },
 ];

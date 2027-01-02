@@ -36,7 +36,21 @@ function buildGuideSchema(spec) {
         name: 'Cho Thuê Xe Máy Tấn Đạt',
         url: `${SITE_ORIGIN}/`,
         telephone: '+84931981789',
+        priceRange: '100.000đ - 180.000đ/ngày',
+        image: `${SITE_ORIGIN}/images/vehicles/optimized/xe-02.jpg`,
+        logo: `${SITE_ORIGIN}/images/brand/tan-dat-logo-512.png`,
         openingHours: 'Mo-Su 05:00-20:30',
+        sameAs: [
+          'https://zalo.me/0931981789',
+          'https://maps.app.goo.gl/VbPs7cTwT4Exm4SP9',
+        ],
+        hasMap:
+          'https://www.google.com/maps/place/Cho+thu%C3%AA+xe+m%C3%A1y+T%E1%BA%A5n+%C4%90%E1%BA%A1t/@16.0569425,108.172269,17z/data=!3m1!4b1!4m6!3m5!1s0x314219413ec74911:0xa41c45eedbae6d48!8m2!3d16.0569425!4d108.172269!16s%2Fg%2F11_1jdb0sp?hl=vi',
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: 16.0569425,
+          longitude: 108.172269,
+        },
         address: {
           '@type': 'PostalAddress',
           streetAddress:
